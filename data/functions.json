@@ -1,0 +1,3922 @@
+[
+  {
+    "name": "AddObjectArrayItem",
+    "category": "API",
+    "kind": "function",
+    "path": "docs/functions/api/AddObjectArrayItem.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-add-object-array.html",
+    "official_sha256": "e1d9fa4045e4c2c4369c6fa231d8e9a9f173f4927af684b0e104c76293ce63fb",
+    "parameters": [
+      {
+        "name": "apiObject",
+        "type": "API Object",
+        "requirement": "Required",
+        "description": "Constructed SOAP object to operate on; use the schema for the selected method."
+      },
+      {
+        "name": "arrayProperty",
+        "type": "string",
+        "requirement": "Required",
+        "description": "SOAP array-property name on the parent object."
+      },
+      {
+        "name": "itemToAdd",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Array element; supply an object or scalar according to the SOAP schema."
+      }
+    ],
+    "syntax": "AddObjectArrayItem(apiObject, arrayProperty, itemToAdd)"
+  },
+  {
+    "name": "CreateObject",
+    "category": "API",
+    "kind": "function",
+    "path": "docs/functions/api/CreateObject.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-create-object.html",
+    "official_sha256": "417578d3e3db93995402023af649a308be36033c74bfaf271e744b0efb01f334",
+    "parameters": [
+      {
+        "name": "objectName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "SOAP type or Salesforce object API name, as appropriate to this function."
+      }
+    ],
+    "syntax": "CreateObject(objectName)"
+  },
+  {
+    "name": "InvokeCreate",
+    "category": "API",
+    "kind": "function",
+    "path": "docs/functions/api/InvokeCreate.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-invoke-create.html",
+    "official_sha256": "ecefb76d2edd1a3af94f1d84df02c696a3d9dc2c4f47d5390e0b5b390e86af1e",
+    "parameters": [
+      {
+        "name": "apiObject",
+        "type": "API Object",
+        "requirement": "Required",
+        "description": "Constructed SOAP object to operate on; use the schema for the selected method."
+      },
+      {
+        "name": "statusMessage",
+        "type": "AMPscript variable",
+        "requirement": "Output variable (required)",
+        "description": "Output variable receiving the operation-level status message."
+      },
+      {
+        "name": "errorCode",
+        "type": "AMPscript variable",
+        "requirement": "Output variable (required)",
+        "description": "Output variable receiving the API error code."
+      },
+      {
+        "name": "createOptionsObject",
+        "type": "API Object",
+        "requirement": "Optional",
+        "description": "Optional operation-specific SOAP options object."
+      }
+    ],
+    "syntax": "InvokeCreate(apiObject, statusMessage, errorCode, createOptionsObject)"
+  },
+  {
+    "name": "InvokeDelete",
+    "category": "API",
+    "kind": "function",
+    "path": "docs/functions/api/InvokeDelete.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-invoke-delete.html",
+    "official_sha256": "22e435cd9275ce4c71bf569cb3a0596892650b232633a49a0b5d42dbac1bba6c",
+    "parameters": [
+      {
+        "name": "apiObject",
+        "type": "API Object",
+        "requirement": "Required",
+        "description": "Constructed SOAP object to operate on; use the schema for the selected method."
+      },
+      {
+        "name": "statusMessage",
+        "type": "AMPscript variable",
+        "requirement": "Output variable (required)",
+        "description": "Output variable receiving the operation-level status message."
+      },
+      {
+        "name": "errorCode",
+        "type": "AMPscript variable",
+        "requirement": "Output variable (required)",
+        "description": "Output variable receiving the API error code."
+      },
+      {
+        "name": "deleteOptionsObject",
+        "type": "API Object",
+        "requirement": "Optional",
+        "description": "Optional operation-specific SOAP options object."
+      }
+    ],
+    "syntax": "InvokeDelete(apiObject, statusMessage, errorCode, deleteOptionsObject)"
+  },
+  {
+    "name": "InvokeExecute",
+    "category": "API",
+    "kind": "function",
+    "path": "docs/functions/api/InvokeExecute.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-invoke-execute.html",
+    "official_sha256": "da8c97731433e3cb0f2ba2806e09225b0b6daa87a2ea5c8b8c0dd243c76330c6",
+    "parameters": [
+      {
+        "name": "apiObject",
+        "type": "API Object",
+        "requirement": "Required",
+        "description": "Constructed SOAP object to operate on; use the schema for the selected method."
+      },
+      {
+        "name": "statusMessage",
+        "type": "AMPscript variable",
+        "requirement": "Output variable; pass a variable when used",
+        "description": "Output variable receiving the operation-level status message."
+      },
+      {
+        "name": "requestId",
+        "type": "AMPscript variable",
+        "requirement": "Output variable; pass a variable when used",
+        "description": "Output variable receiving the SOAP request correlation ID."
+      }
+    ],
+    "syntax": "InvokeExecute(apiObject, statusMessage, requestId)"
+  },
+  {
+    "name": "InvokePerform",
+    "category": "API",
+    "kind": "function",
+    "path": "docs/functions/api/InvokePerform.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-invoke-perform.html",
+    "official_sha256": "25f513ab99c408c0a7a3e58bb6b3213ce97f5263eedf477eab3ac8a788ba0290",
+    "parameters": [
+      {
+        "name": "apiObject",
+        "type": "API Object",
+        "requirement": "Required",
+        "description": "Constructed SOAP object to operate on; use the schema for the selected method."
+      },
+      {
+        "name": "actionToPerform",
+        "type": "string",
+        "requirement": "Required",
+        "description": "SOAP action supported by the chosen object, such as start or stop."
+      },
+      {
+        "name": "statusMessage",
+        "type": "AMPscript variable",
+        "requirement": "Output variable; pass a variable when used",
+        "description": "Output variable receiving the operation-level status message."
+      }
+    ],
+    "syntax": "InvokePerform(apiObject, actionToPerform, statusMessage)"
+  },
+  {
+    "name": "InvokeRetrieve",
+    "category": "API",
+    "kind": "function",
+    "path": "docs/functions/api/InvokeRetrieve.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-invoke-retrieve.html",
+    "official_sha256": "59c7f6dd625dde7efaa39908ffeb18317af9bdc94c59a4bde86990f2fa6a704f",
+    "parameters": [
+      {
+        "name": "apiObject",
+        "type": "API Object",
+        "requirement": "Required",
+        "description": "Constructed SOAP object to operate on; use the schema for the selected method."
+      },
+      {
+        "name": "statusMessage",
+        "type": "AMPscript variable",
+        "requirement": "Output variable; pass a variable when used",
+        "description": "Output variable receiving the operation-level status message."
+      },
+      {
+        "name": "requestId",
+        "type": "AMPscript variable",
+        "requirement": "Output variable; pass a variable when used",
+        "description": "Output variable receiving the SOAP request correlation ID."
+      }
+    ],
+    "syntax": "InvokeRetrieve(apiObject, statusMessage, requestId)"
+  },
+  {
+    "name": "InvokeUpdate",
+    "category": "API",
+    "kind": "function",
+    "path": "docs/functions/api/InvokeUpdate.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-invoke-update.html",
+    "official_sha256": "ed2cb78fac2cfc9ab5abe8c39a685559d9e29abb567575a6127e395a338d8915",
+    "parameters": [
+      {
+        "name": "apiObject",
+        "type": "API object",
+        "requirement": "Required",
+        "description": "Constructed SOAP object to operate on; use the schema for the selected method."
+      },
+      {
+        "name": "statusMessage",
+        "type": "AMPscript variable",
+        "requirement": "Output variable; pass a variable when used",
+        "description": "Output variable receiving the operation-level status message."
+      },
+      {
+        "name": "errorCode",
+        "type": "AMPscript variable",
+        "requirement": "Output variable; pass a variable when used",
+        "description": "Output variable receiving the API error code."
+      },
+      {
+        "name": "updateOptions",
+        "type": "API object",
+        "requirement": "Optional",
+        "description": "Optional operation-specific SOAP options object."
+      }
+    ],
+    "syntax": "InvokeUpdate(apiObject, statusMessage, errorCode, [updateOptions])"
+  },
+  {
+    "name": "RaiseError",
+    "category": "API",
+    "kind": "function",
+    "path": "docs/functions/api/RaiseError.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-raise-error.html",
+    "official_sha256": "b31e2f5e261b176e9398c988df97babbfeb4d2db00f37068589dd4cce8259c78",
+    "parameters": [
+      {
+        "name": "errorMessage",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Error text for RaiseError; fallback rendered content for content retrieval functions."
+      },
+      {
+        "name": "boolSkipCurrentOnly",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true skips the current subscriber; false (default) stops the entire email job."
+      },
+      {
+        "name": "apiErrorCode",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Custom error identifier for diagnostics; string code or numeric code respectively."
+      },
+      {
+        "name": "apiErrorNumber",
+        "type": "number",
+        "requirement": "Optional",
+        "description": "Custom error identifier for diagnostics; string code or numeric code respectively."
+      },
+      {
+        "name": "boolPreserveDataExt",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true retains preceding AMPscript DE writes when an error skips the subscriber; false does not retain them."
+      }
+    ],
+    "syntax": "RaiseError(errorMessage, boolSkipCurrentOnly, apiErrorCode, apiErrorNumber, boolPreserveDataExt)"
+  },
+  {
+    "name": "SetObjectProperty",
+    "category": "API",
+    "kind": "function",
+    "path": "docs/functions/api/SetObjectProperty.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-api/mc-ampscript-reference-api-set-object-property.html",
+    "official_sha256": "107ae8849827b88ba8aefcb959b6d3ac05cad14ab0277155b5c64d3d0cf3e3f4",
+    "parameters": [
+      {
+        "name": "apiObject",
+        "type": "API Object",
+        "requirement": "Required",
+        "description": "Constructed SOAP object to operate on; use the schema for the selected method."
+      },
+      {
+        "name": "propertyName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "SOAP property name to assign."
+      },
+      {
+        "name": "propertyValue",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value matching the SOAP property type; may itself be a constructed object."
+      }
+    ],
+    "syntax": "SetObjectProperty(apiObject, propertyName, propertyValue)"
+  },
+  {
+    "name": "UpsertContact",
+    "category": "Contacts",
+    "kind": "function",
+    "path": "docs/functions/contacts/UpsertContact.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-contacts/mc-ampscript-reference-contacts-upsert-contact.html",
+    "official_sha256": "eb0cfe013f8fe0f8f4f701171174f3003450db1987d12e463f3df90faddf24ff",
+    "parameters": [
+      {
+        "name": "channel",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Use mobile; no other channel is supported by this function."
+      },
+      {
+        "name": "attribute",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Attribute name to read; for UpsertContact this must be phone."
+      },
+      {
+        "name": "phoneNumber",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Phone string; include country code for UpsertContact. IsPhoneNumber checks NANP formatting."
+      },
+      {
+        "name": "keyToUpsert1",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "MobileConnect attribute name; append more name/value pairs if needed."
+      },
+      {
+        "name": "valueToUpsert1",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Value for the corresponding MobileConnect attribute."
+      }
+    ],
+    "syntax": "UpsertContact(channel, attribute, phoneNumber, keyToUpsert1, valueToUpsert1, [keyToUpsert2, valueToUpsert2 ...] )"
+  },
+  {
+    "name": "AttachFile",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/AttachFile.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-attach-file.html",
+    "official_sha256": "a3755be2bf14f47d67a5fce86f8e352b90a82a7d5c5f0d77146b1e1003226142",
+    "parameters": [
+      {
+        "name": "fileLocationType",
+        "type": "string",
+        "requirement": "Required",
+        "description": "One of http, ftp, or contentbuilder."
+      },
+      {
+        "name": "fileLocation",
+        "type": "string",
+        "requirement": "Required",
+        "description": "HTTP URL, Enhanced FTP Import-folder filename, or Content Builder external key; maximum 2,088 characters."
+      },
+      {
+        "name": "attachmentFileName",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Recipient-facing attachment filename; omitted values use source/header-derived naming."
+      },
+      {
+        "name": "boolViewOnWeb",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "Enable a web-view file link; supported only for an http attachment."
+      },
+      {
+        "name": "viewOnWebLocation",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "URL of the web-view file; required when boolViewOnWeb is true; http attachments only."
+      },
+      {
+        "name": "viewOnWebFileName",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Web-view filename; http attachments only."
+      },
+      {
+        "name": "viewOnWebDuration",
+        "type": "number",
+        "requirement": "Optional",
+        "description": "Number of days the web-view link is shown; http attachments only."
+      },
+      {
+        "name": "boolContentDispositionAttachment",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true requests attachment disposition; false requests inline disposition."
+      }
+    ],
+    "syntax": "AttachFile(fileLocationType, fileLocation, attachmentFileName, boolViewOnWeb, viewOnWebLocation, viewOnWebFileName, viewOnWebDuration, boolContentDispositionAttachment)"
+  },
+  {
+    "name": "BarCodeURL",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/BarCodeURL.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-barcode-url.html",
+    "official_sha256": "9b25da75b2b154d8f52c88ec0d204e333c4a00cc252192b6cfbc947fbc01421a",
+    "parameters": [
+      {
+        "name": "valueToConvert",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Text to encode as a barcode; allowed characters depend on barcodeType."
+      },
+      {
+        "name": "barcodeType",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Barcode code such as code128auto; supported types and input lengths are listed in the official table."
+      },
+      {
+        "name": "width",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Output image dimension in pixels."
+      },
+      {
+        "name": "height",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Output image dimension in pixels."
+      },
+      {
+        "name": "checksumValue",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Checksum to use where required by the barcode symbology."
+      },
+      {
+        "name": "boolShowText",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true/1 prints the encoded value below the barcode."
+      },
+      {
+        "name": "altText",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Alternate caption used when boolShowText is false."
+      },
+      {
+        "name": "rotation",
+        "type": "number",
+        "requirement": "Optional",
+        "description": "Barcode orientation: 0, 90, 180, or 270 degrees."
+      },
+      {
+        "name": "boolTransparentBG",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true/1 uses transparency; otherwise the background is white."
+      }
+    ],
+    "syntax": "BarCodeURL(valueToConvert, barcodeType, width, height, checksumValue, boolShowText, altText, rotation, boolTransparentBG)"
+  },
+  {
+    "name": "BeginImpressionRegion",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/BeginImpressionRegion.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-begin-impression-region.html",
+    "official_sha256": "587b0373e62b7571590853ccf242bdd141c824b9d1939f28b7713a1c997ba7a0",
+    "parameters": [
+      {
+        "name": "regionName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Impression-tracking region name; tracking is supported in outbound messages."
+      }
+    ],
+    "syntax": "BeginImpressionRegion(regionName)"
+  },
+  {
+    "name": "BuildOptionList",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/BuildOptionList.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-build-option-list.html",
+    "official_sha256": "1f10fa2ce344ad051cbc52d87620df784dad4ed34857c97b31c00892f2efd029",
+    "parameters": [
+      {
+        "name": "defaultSelection",
+        "type": "string or number",
+        "requirement": "Required",
+        "description": "Option value to mark as initially selected."
+      },
+      {
+        "name": "option1Value",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Submitted value of an option; append more value/text pairs for more options."
+      },
+      {
+        "name": "option1Text",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Visible option label paired with its submitted value."
+      }
+    ],
+    "syntax": "BuildOptionList(defaultSelection, option1Value, option1Text, [option2Value, option2Text] ... )"
+  },
+  {
+    "name": "BuildRowSetFromString",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/BuildRowSetFromString.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-build-rowset-from-string.html",
+    "official_sha256": "bd7f5539f6fa6534d715356c6ffdfa0e84b036e4b30af91515b1d965f1d72fe1",
+    "parameters": [
+      {
+        "name": "sourceData",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Delimited text to split into a single-column rowset."
+      },
+      {
+        "name": "delimiter",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Separator used to divide the source text."
+      }
+    ],
+    "syntax": "BuildRowSetFromString(sourceData, delimiter)"
+  },
+  {
+    "name": "BuildRowSetFromXML",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/BuildRowSetFromXML.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-build-rowset-from-xml.html",
+    "official_sha256": "2e19cc31b42cbf1559deef92f1040757bc3e3b185dcef609567f94095ba8e10f",
+    "parameters": [
+      {
+        "name": "xmlData",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Well-formed XML input document."
+      },
+      {
+        "name": "xpathExpression",
+        "type": "string",
+        "requirement": "Required",
+        "description": "XPath selecting the XML nodes to expose as rows."
+      },
+      {
+        "name": "boolReturnEmptyOnError",
+        "type": "boolean",
+        "requirement": "Required",
+        "description": "Despite the name: Salesforce documents false as empty rowset on syntax/XPath error, true as exception."
+      }
+    ],
+    "syntax": "BuildRowSetFromXml(xmlData, xpathExpression, boolReturnEmptyOnError)"
+  },
+  {
+    "name": "ContentArea",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/ContentArea.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-area.html",
+    "official_sha256": "aa282bc6992e936cd558d1098e1918e096287d542c4655de89ece979d727c799",
+    "parameters": [
+      {
+        "name": "contentAreaId",
+        "type": "string or number",
+        "requirement": "Required",
+        "description": "Numeric asset ID in the relevant Classic or Content Builder repository."
+      },
+      {
+        "name": "impressionRegionName",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Impression-tracking region name; tracking is supported in outbound messages."
+      },
+      {
+        "name": "boolErrorOnMissingContentArea",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true (default) raises for missing/invalid content; false permits fallback content."
+      },
+      {
+        "name": "errorMessage",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Error text for RaiseError; fallback rendered content for content retrieval functions."
+      },
+      {
+        "name": "statusCode",
+        "type": "number",
+        "requirement": "Output variable; pass a variable when used",
+        "description": "Output variable: 0 for successfully rendered content, -1 for missing/invalid content."
+      }
+    ],
+    "syntax": "ContentArea(contentAreaId, [impressionRegionName], [boolErrorOnMissingContentArea], [errorMessage], [statusCode])"
+  },
+  {
+    "name": "ContentAreaByName",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/ContentAreaByName.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-area-by-name.html",
+    "official_sha256": "bf3013eb3f951dc7d31cefdc853cd1f76a8afc7c80e377b80842df11dab45800",
+    "parameters": [
+      {
+        "name": "contentAreaName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Full folder path and asset name in the relevant content repository."
+      },
+      {
+        "name": "impressionRegionName",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Impression-tracking region name; tracking is supported in outbound messages."
+      },
+      {
+        "name": "boolErrorOnMissingContentArea",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true (default) raises for missing/invalid content; false permits fallback content."
+      },
+      {
+        "name": "errorMessage",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Error text for RaiseError; fallback rendered content for content retrieval functions."
+      },
+      {
+        "name": "statusCode",
+        "type": "number",
+        "requirement": "Output variable; pass a variable when used",
+        "description": "Output variable: 0 for successfully rendered content, -1 for missing/invalid content."
+      }
+    ],
+    "syntax": "ContentAreaByName(contentAreaName, [impressionRegionName], [boolErrorOnMissingContentArea], [errorMessage], [statusCode])"
+  },
+  {
+    "name": "ContentBlockbyId",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/ContentBlockbyId.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-block-by-id.html",
+    "official_sha256": "b3d19b6246f011267b6dbeae240ee2b1b7db00a393770b99f9c5d6224d8f5e1d",
+    "parameters": [
+      {
+        "name": "contentBlockId",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Numeric asset ID in the relevant Classic or Content Builder repository."
+      },
+      {
+        "name": "impressionRegionName",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Impression-tracking region name; tracking is supported in outbound messages."
+      },
+      {
+        "name": "boolErrorOnMissingContentBlock",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true (default) raises for missing/invalid content; false permits fallback content."
+      },
+      {
+        "name": "errorMessage",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Error text for RaiseError; fallback rendered content for content retrieval functions."
+      },
+      {
+        "name": "statusCode",
+        "type": "number",
+        "requirement": "Output variable; pass a variable when used",
+        "description": "Output variable: 0 for successfully rendered content, -1 for missing/invalid content."
+      }
+    ],
+    "syntax": "ContentBlockbyId(contentBlockId, impressionRegionName, boolErrorOnMissingContentBlock, errorMessage, statusCode)"
+  },
+  {
+    "name": "ContentBlockbyKey",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/ContentBlockbyKey.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-block-by-key.html",
+    "official_sha256": "da36e3c3077e8a6da416b2d7df5fe3332fbc10b4f60fe56caed3a9bcaaf8d6b0",
+    "parameters": [
+      {
+        "name": "contentBlockKey",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Content Builder block external/customer key."
+      },
+      {
+        "name": "impressionRegionName",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Impression-tracking region name; tracking is supported in outbound messages."
+      },
+      {
+        "name": "boolErrorOnMissingContentBlock",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true (default) raises for missing/invalid content; false permits fallback content."
+      },
+      {
+        "name": "errorMessage",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Error text for RaiseError; fallback rendered content for content retrieval functions."
+      },
+      {
+        "name": "statusCode",
+        "type": "number",
+        "requirement": "Output variable; pass a variable when used",
+        "description": "Output variable: 0 for successfully rendered content, -1 for missing/invalid content."
+      }
+    ],
+    "syntax": "ContentBlockByKey(contentBlockKey, impressionRegionName, boolErrorOnMissingContentBlock, errorMessage, statusCode)"
+  },
+  {
+    "name": "ContentBlockbyName",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/ContentBlockbyName.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-block-by-name.html",
+    "official_sha256": "896fc6496fa6896a4c2232115c32fdb76e58bf114d9979e3054a1c5e158bfa00",
+    "parameters": [
+      {
+        "name": "contentBlockName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Full folder path and asset name in the relevant content repository."
+      },
+      {
+        "name": "impressionRegionName",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Impression-tracking region name; tracking is supported in outbound messages."
+      },
+      {
+        "name": "boolErrorOnMissingContentBlock",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true (default) raises for missing/invalid content; false permits fallback content."
+      },
+      {
+        "name": "errorMessage",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Error text for RaiseError; fallback rendered content for content retrieval functions."
+      },
+      {
+        "name": "statusCode",
+        "type": "number",
+        "requirement": "Output variable; pass a variable when used",
+        "description": "Output variable: 0 for successfully rendered content, -1 for missing/invalid content."
+      }
+    ],
+    "syntax": "ContentBlockByName(contentBlockName, impressionRegionName, boolErrorOnMissingContentBlock, errorMessage, statusCode)"
+  },
+  {
+    "name": "ContentImagebyID",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/ContentImagebyID.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-image-by-id.html",
+    "official_sha256": "ba6907775660a9fa7d90386326ec093348f469750d438de9b3d04f67c8710150",
+    "parameters": [
+      {
+        "name": "imageExternalId",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Content Builder Image asset ID, not an Image Block ID."
+      },
+      {
+        "name": "defaultImageExternalId",
+        "type": "string",
+        "requirement": "Fallback; supplied in example (official wording inconsistent)",
+        "description": "Fallback Content Builder Image ID; the example supplies it to avoid ambiguity in official required/optional wording."
+      }
+    ],
+    "syntax": "ContentImageById(imageExternalId, defaultImageExternalId)"
+  },
+  {
+    "name": "ContentImagebyKey",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/ContentImagebyKey.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-image-by-key.html",
+    "official_sha256": "452ee5cf661cb1fda25e524b262dc536135d00ee3b4080b86af7dbab408f36d8",
+    "parameters": [
+      {
+        "name": "imageExternalKey",
+        "type": "string",
+        "requirement": "Required",
+        "description": "External key of the image in Content Builder or Classic Portfolio, depending on the function."
+      },
+      {
+        "name": "defaultImageExternalKey",
+        "type": "string",
+        "requirement": "Fallback; supplied in example (official wording inconsistent)",
+        "description": "Fallback image external key in the same image repository."
+      }
+    ],
+    "syntax": "ContentImageByKey(imageExternalKey, defaultImageExternalKey)"
+  },
+  {
+    "name": "CreateSmsConversation",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/CreateSmsConversation.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sms/mc-ampscript-reference-sms-create-sms-conversation.html",
+    "official_sha256": "98d691b15805ddaec76b70a41867ba2ac7d4ecbaae085fa5b1e1944e0c453e56",
+    "parameters": [
+      {
+        "name": "originationNumber",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Provisioned MobileConnect short/long code used by this conversation."
+      },
+      {
+        "name": "destinationNumber",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Contact phone number including country code."
+      },
+      {
+        "name": "nextKeyword",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Configured MobileConnect keyword for the next conversation path."
+      },
+      {
+        "name": "app",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Use MOBILECONNECT; other values are invalid."
+      }
+    ],
+    "syntax": "CreateSmsConversation(originationNumber, destinationNumber, nextKeyword, app)"
+  },
+  {
+    "name": "EndImpressionRegion",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/EndImpressionRegion.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-end-impression-region.html",
+    "official_sha256": "5d06b7683437188e2010f3f1de152e89cc4c1849de6852a7505b1a3b68c7d293",
+    "parameters": [
+      {
+        "name": "boolEndAllRegions",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true closes all open regions; false (default) closes the most recent region."
+      }
+    ],
+    "syntax": "EndImpressionRegion(boolEndAllRegions)"
+  },
+  {
+    "name": "EndSmsConversation",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/EndSmsConversation.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sms/mc-ampscript-reference-sms-end-sms-conversation.html",
+    "official_sha256": "79f93d16d77ec96270a3f368533913b596040c329e433ee19aa62c7d21d7498f",
+    "parameters": [
+      {
+        "name": "originationNumber",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Provisioned MobileConnect short/long code used by this conversation."
+      },
+      {
+        "name": "destinationNumber",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Contact phone number including country code."
+      }
+    ],
+    "syntax": "EndSmsConversation(originationNumber, destinationNumber)"
+  },
+  {
+    "name": "GetPortfolioItem",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/GetPortfolioItem.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-get-portfolio-item.html",
+    "official_sha256": "99d22a23a6077749801b56b9bc58539d36a00b282e899fe64438ef07ffe82364",
+    "parameters": [
+      {
+        "name": "itemExternalKey",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Classic Portfolio item external key."
+      }
+    ],
+    "syntax": "GetPortfolioItem(itemExternalKey)"
+  },
+  {
+    "name": "Image",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/Image.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-image.html",
+    "official_sha256": "544435d5c17fc397b6e84cd4d31b4c1290f45d9c925e6390ce8a8ccaab6a3844",
+    "parameters": [
+      {
+        "name": "imageExternalKey",
+        "type": "string",
+        "requirement": "Required",
+        "description": "External key of the image in Content Builder or Classic Portfolio, depending on the function."
+      },
+      {
+        "name": "defaultImageExternalKey",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Fallback image external key in the same image repository."
+      }
+    ],
+    "syntax": "Image(imageExternalKey, defaultImageExternalKey)"
+  },
+  {
+    "name": "_messageContext",
+    "category": "Content",
+    "kind": "variable",
+    "path": "docs/functions/content/_messageContext.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/guide/mc-ampscript-guide-language-basics-personalization-strings-message-context.html",
+    "official_sha256": "705aad8ee1f0cc03e75124ad917a8f45f84aa8f7504800b73e4ba210c401151d",
+    "parameters": [],
+    "syntax": "_messagecontext"
+  },
+  {
+    "name": "SetSmsConversationNextKeyword",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/SetSmsConversationNextKeyword.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sms/mc-ampscript-reference-sms-set-sms-conversation-next-keyword.html",
+    "official_sha256": "0895c542fc6967fe8e73f3438e86f3cefda089c6417ff54e0cfdc09b572e727d",
+    "parameters": [
+      {
+        "name": "originationNumber",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Provisioned MobileConnect short/long code used by this conversation."
+      },
+      {
+        "name": "destinationNumber",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Contact phone number including country code."
+      },
+      {
+        "name": "keyword",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Configured MobileConnect keyword for the next conversation path."
+      }
+    ],
+    "syntax": "SetSmsConversationNextKeyword(originationNumber, destinationNumber, keyword)"
+  },
+  {
+    "name": "TransformXML",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/TransformXML.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-transform-xml.html",
+    "official_sha256": "b38c9d552a6037d285db944b28343a9028c79e948e81afdb8dc2f939cda9f9a0",
+    "parameters": [
+      {
+        "name": "xmlDocument",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Well-formed XML input document."
+      },
+      {
+        "name": "xslDocument",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Well-formed XSL stylesheet used to transform the XML."
+      }
+    ],
+    "syntax": "TransformXML(xmlDocument, xslDocument)"
+  },
+  {
+    "name": "TreatAsContent",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/TreatAsContent.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-treat-as-content.html",
+    "official_sha256": "92c72bc4576b3cadc659ad25bdd56ef7e3b473153050111716654ebb133e23e7",
+    "parameters": [
+      {
+        "name": "stringToReturn",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Trusted content string to evaluate, including any embedded personalization or AMPscript."
+      }
+    ],
+    "syntax": "TreatAsContent(stringToReturn)"
+  },
+  {
+    "name": "TreatAsContentArea",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/TreatAsContentArea.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-treat-as-content-area.html",
+    "official_sha256": "6a9f5a898691e6de284cc609049c19be7e7906bc5f99a30b96876b9e88e43cc8",
+    "parameters": [
+      {
+        "name": "contentKey",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Case-insensitive virtual content cache key; HTML and text are separate contexts."
+      },
+      {
+        "name": "contentValue",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Trusted content stored/rendered under the cache key."
+      },
+      {
+        "name": "impressionRegion",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Impression-tracking region name; tracking is supported in outbound messages."
+      }
+    ],
+    "syntax": "TreatAsContentArea(contentKey, contentValue, impressionRegion)"
+  },
+  {
+    "name": "WAT",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/WAT.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-wat.html",
+    "official_sha256": "b14b6c168d1e88e443d970963de854fd3cc09b26434ec257cdc3c2fbdc2adf62",
+    "parameters": [
+      {
+        "name": "parameterSetKey",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Support-configured Web Analytics Connector parameter-set external key."
+      },
+      {
+        "name": "parameterValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Substitution value for WAT; query-parameter value for a page URL. Additional values/pairs follow in order."
+      }
+    ],
+    "syntax": "WAT(parameterSetKey, parameterValue1, [parameterValue2, ...])"
+  },
+  {
+    "name": "WATP",
+    "category": "Content",
+    "kind": "function",
+    "path": "docs/functions/content/WATP.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-content/mc-ampscript-reference-content-wat.html",
+    "official_sha256": "b14b6c168d1e88e443d970963de854fd3cc09b26434ec257cdc3c2fbdc2adf62",
+    "parameters": [
+      {
+        "name": "position",
+        "type": "number",
+        "requirement": "Required",
+        "description": "1-based position of the value supplied after the WAT parameter-set key."
+      }
+    ],
+    "syntax": "WATP(position)"
+  },
+  {
+    "name": "ClaimRow",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/ClaimRow.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-claim-row.html",
+    "official_sha256": "621b9e862e342a7814322c13548ccdd59c91f43361ae774cd9b6fb9d7cb0b4af",
+    "parameters": [
+      {
+        "name": "dataExt",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Data extension name; not its external key. Claim functions require a literal name."
+      },
+      {
+        "name": "claimColumn",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Required non-nullable Boolean claim marker with default false."
+      },
+      {
+        "name": "claimantColumn",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Column recording the claimant; more claimant column/value pairs may follow."
+      },
+      {
+        "name": "claimantValue",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value written to the corresponding claimant column."
+      }
+    ],
+    "syntax": "ClaimRow(dataExt, claimColumn, claimantColumn1, claimantValue1, [claimantColumn2, claimantValue2 ...])"
+  },
+  {
+    "name": "ClaimRowValue",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/ClaimRowValue.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-claim-row-value.html",
+    "official_sha256": "ee9b01a951c359695e0ee1e6a510b9ed2a44d46c40bafb9e6c67d6b25623d4bc",
+    "parameters": [
+      {
+        "name": "dataExt",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Data extension name; not its external key. Claim functions require a literal name."
+      },
+      {
+        "name": "returnValueColumn",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Column whose value is returned."
+      },
+      {
+        "name": "claimColumn",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Required non-nullable Boolean claim marker with default false."
+      },
+      {
+        "name": "valueIfClaimed",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Fallback returned when no unclaimed row remains."
+      },
+      {
+        "name": "claimantColumn",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Column recording the claimant; more claimant column/value pairs may follow."
+      },
+      {
+        "name": "claimantValue",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value written to the corresponding claimant column."
+      }
+    ],
+    "syntax": "ClaimRowValue(dataExt, returnValueColumn, claimColumn, valueIfClaimed, claimantColumn1, claimantValue1, [claimantColumn2, claimantValue2 ...])"
+  },
+  {
+    "name": "DataExtensionRowCount",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/DataExtensionRowCount.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-de-row-count.html",
+    "official_sha256": "a6738a7add4712e010c7f83ad7415962fb5708ae8b7a485d0fcdc84c8d7bd969",
+    "parameters": [
+      {
+        "name": "dataExtensionName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Data extension name; not its external key. Claim functions require a literal name."
+      }
+    ],
+    "syntax": "DataExtensionRowCount(dataExtensionName)"
+  },
+  {
+    "name": "DeleteData",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/DeleteData.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-delete-data.html",
+    "official_sha256": "34ea84951caf76d36bc7664e771e091fdbaa9e54a6ffdef237b9c5bb5a8922c9",
+    "parameters": [
+      {
+        "name": "dataExt",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Data extension name; not its external key. Claim functions require a literal name."
+      },
+      {
+        "name": "columnName1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "DE column used for insertion or deletion matching, according to the function."
+      },
+      {
+        "name": "valueToDelete1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value to match in the corresponding delete-filter column."
+      }
+    ],
+    "syntax": "DeleteData(dataExt, columnName1, valueToDelete1, [columnName2, valueToDelete2 ...])"
+  },
+  {
+    "name": "DeleteDE",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/DeleteDE.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-delete-de.html",
+    "official_sha256": "8a46268a135afa5dce125410c254b3e372fe959f503f9db7a12cb8d7e43581b1",
+    "parameters": [
+      {
+        "name": "dataExt",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Data extension name; not its external key. Claim functions require a literal name."
+      },
+      {
+        "name": "columnName1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "DE column used for insertion or deletion matching, according to the function."
+      },
+      {
+        "name": "valueToDelete1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value to match in the corresponding delete-filter column."
+      }
+    ],
+    "syntax": "DeleteDE(dataExt, columnName1, valueToDelete1, [columnName2, valueToDelete2 ...])"
+  },
+  {
+    "name": "ExecuteFilter",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/ExecuteFilter.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-execute-filter.html",
+    "official_sha256": "651eeadbd67ff20e3362f0767ef0c742d8136c8c3946e619ddbcc5ca9d923c1b",
+    "parameters": [
+      {
+        "name": "dataFilterExternalId",
+        "type": "string",
+        "requirement": "Required",
+        "description": "External key of a saved filter based on a DE, not a profile-attribute filter."
+      }
+    ],
+    "syntax": "ExecuteFilter(dataFilterExternalId)"
+  },
+  {
+    "name": "ExecuteFilterOrderedRows",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/ExecuteFilterOrderedRows.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-execute-filter-ordered-rows.html",
+    "official_sha256": "4fdeb6133e0f0bbfc5a76542b3b5bf8aba3124d13c75b8b318f58da5abf03569",
+    "parameters": [
+      {
+        "name": "dataFilterExternalId",
+        "type": "string",
+        "requirement": "Required",
+        "description": "External key of a saved filter based on a DE, not a profile-attribute filter."
+      },
+      {
+        "name": "numRows",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Requested result count. See the function\u2019s limit and special zero behavior below."
+      },
+      {
+        "name": "sortColumn",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Column plus ASC/DESC; lookup functions also allow comma-separated sort clauses."
+      }
+    ],
+    "syntax": "ExecuteFilterOrderedRows(dataFilterExternalId, numRows, sortColumn)"
+  },
+  {
+    "name": "Field",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/Field.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-field.html",
+    "official_sha256": "684b3e95698310f7dc7abef045e8b1c462d6ab4089688134ada1fd4b4c2f8185",
+    "parameters": [
+      {
+        "name": "row",
+        "type": "row object",
+        "requirement": "Required",
+        "description": "Row object returned by Row or ClaimRow."
+      },
+      {
+        "name": "fieldName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Field name to read/write; Field also accepts ordinal 1 for an unnamed string-rowset column."
+      },
+      {
+        "name": "boolExceptionIfNotFound",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true (default) raises for missing field; false returns empty text."
+      }
+    ],
+    "syntax": "Field(row, fieldName, boolExceptionIfNotFound)"
+  },
+  {
+    "name": "InsertData",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/InsertData.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-insert-data.html",
+    "official_sha256": "863e324d5d9e67ea17c11f12462cfd4b7c03795b6903164dda3b5980676a7c3d",
+    "parameters": [
+      {
+        "name": "dataExt",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Data extension name; not its external key. Claim functions require a literal name."
+      },
+      {
+        "name": "columnName1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "DE column used for insertion or deletion matching, according to the function."
+      },
+      {
+        "name": "valueToInsert1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value inserted into the corresponding DE column; further pairs may follow."
+      }
+    ],
+    "syntax": "InsertData(dataExt, columnName1, valueToInsert1, [columnName2, valueToInsert2 ...])"
+  },
+  {
+    "name": "InsertDE",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/InsertDE.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-insert-de.html",
+    "official_sha256": "d71b84ae3844f4b3be11b0f401b0d6befa45df217075e1bb11938cb8ae34bd65",
+    "parameters": [
+      {
+        "name": "dataExt",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Data extension name; not its external key. Claim functions require a literal name."
+      },
+      {
+        "name": "columnName1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "DE column used for insertion or deletion matching, according to the function."
+      },
+      {
+        "name": "valueToInsert1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value inserted into the corresponding DE column; further pairs may follow."
+      }
+    ],
+    "syntax": "InsertDE(dataExt, columnName1, valueToInsert1, [columnName2, valueToInsert2 ...])"
+  },
+  {
+    "name": "Lookup",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/Lookup.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-lookup.html",
+    "official_sha256": "f4a54e4b40cfd6bf4c491017384e6517db90afc77965747e3887911c557369c8",
+    "parameters": [
+      {
+        "name": "dataObject",
+        "type": "string",
+        "requirement": "Required",
+        "description": "DE name in Engagement; marketing-object API name in Next."
+      },
+      {
+        "name": "returnColumn",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Column whose value is returned."
+      },
+      {
+        "name": "searchColumn1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Name of a matching column; append a value for each search column."
+      },
+      {
+        "name": "searchValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Match value for the corresponding search column; multiple pairs narrow the match."
+      }
+    ],
+    "syntax": "Lookup(dataObject, returnColumn, searchColumn1, searchValue1, [searchColumn2, searchValue2...])"
+  },
+  {
+    "name": "LookupOrderedRows",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/LookupOrderedRows.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-lookup-ordered-rows.html",
+    "official_sha256": "e537c7efd06599f16ebfd700a26f28ed10c562dd9cd87ba2687713335bec65f6",
+    "parameters": [
+      {
+        "name": "dataExt",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Data extension name; not its external key. Claim functions require a literal name."
+      },
+      {
+        "name": "numRows",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Requested result count. See the function\u2019s limit and special zero behavior below."
+      },
+      {
+        "name": "sortColumn",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Column plus ASC/DESC; lookup functions also allow comma-separated sort clauses."
+      },
+      {
+        "name": "searchColumn1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Name of a matching column; append a value for each search column."
+      },
+      {
+        "name": "searchValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Match value for the corresponding search column; multiple pairs narrow the match."
+      }
+    ],
+    "syntax": "LookupOrderedRows(dataExt, numRows, sortColumn, searchColumn1, searchValue1, [searchColumn2, searchValue2 ...])"
+  },
+  {
+    "name": "LookupOrderedRowsCS",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/LookupOrderedRowsCS.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-lookup-ordered-rows-cs.html",
+    "official_sha256": "b83a12f8ee43570719a171efe25f24d37def2c63f0c701ecd70dc16d733003c1",
+    "parameters": [
+      {
+        "name": "dataExt",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Data extension name; not its external key. Claim functions require a literal name."
+      },
+      {
+        "name": "numRows",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Requested result count. See the function\u2019s limit and special zero behavior below."
+      },
+      {
+        "name": "sortColumn",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Column plus ASC/DESC; lookup functions also allow comma-separated sort clauses."
+      },
+      {
+        "name": "searchColumn1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Name of a matching column; append a value for each search column."
+      },
+      {
+        "name": "searchValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Match value for the corresponding search column; multiple pairs narrow the match."
+      }
+    ],
+    "syntax": "LookupOrderedRowsCS(dataExt, numRows, sortColumn, searchColumn1, searchValue1, [searchColumn2, searchValue2 ...])"
+  },
+  {
+    "name": "LookupRows",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/LookupRows.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-lookup-rows.html",
+    "official_sha256": "e44a263dbef5c6fb0628ba0f6d91de35f126ad9ef153aaa787760441c5a6729f",
+    "parameters": [
+      {
+        "name": "dataExt",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Data extension name; not its external key. Claim functions require a literal name."
+      },
+      {
+        "name": "searchColumn1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Name of a matching column; append a value for each search column."
+      },
+      {
+        "name": "searchValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Match value for the corresponding search column; multiple pairs narrow the match."
+      }
+    ],
+    "syntax": "LookupRows(dataExt, searchColumn1, searchValue1, [searchColumn2, searchValue2...])"
+  },
+  {
+    "name": "LookupRowsCS",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/LookupRowsCS.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-lookup-rows-cs.html",
+    "official_sha256": "4c7622f1d4e23aaa51f9af7816b8c831125182dadc13a9d35ee8f1e59b7256ab",
+    "parameters": [
+      {
+        "name": "dataExt",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Data extension name; not its external key. Claim functions require a literal name."
+      },
+      {
+        "name": "searchColumn1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Name of a matching column; append a value for each search column."
+      },
+      {
+        "name": "searchValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Match value for the corresponding search column; multiple pairs narrow the match."
+      }
+    ],
+    "syntax": "LookupRowsCS(dataExt, searchColumn1, searchValue1, [searchColumn2, searchValue2...])"
+  },
+  {
+    "name": "Row",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/Row.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-row.html",
+    "official_sha256": "3d4fb4cd8a9df05264f5229f232d35c4fe771b329d6688b288f04b1a1aa9e526",
+    "parameters": [
+      {
+        "name": "rowset",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Rowset returned by a lookup, filter, parser, or API retrieve."
+      },
+      {
+        "name": "rowPosition",
+        "type": "string",
+        "requirement": "Required",
+        "description": "1-based row position; must be within RowCount(rowset)."
+      }
+    ],
+    "syntax": "Row(rowset, rowPosition)"
+  },
+  {
+    "name": "RowCount",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/RowCount.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-row-count.html",
+    "official_sha256": "1ccc875a6fd6ccc9aba8d223cce52d8134efad048574e60bcad713c5e0cdafe6",
+    "parameters": [
+      {
+        "name": "rowset",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Rowset returned by a lookup, filter, parser, or API retrieve."
+      }
+    ],
+    "syntax": "RowCount(rowset)"
+  },
+  {
+    "name": "UpdateData",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/UpdateData.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-update-data.html",
+    "official_sha256": "0b44112abdff6cf0718e0b2c32c124670f532018f6948d917acddb64fed6c2a6",
+    "parameters": [
+      {
+        "name": "dataExt",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Data extension name; not its external key. Claim functions require a literal name."
+      },
+      {
+        "name": "columnValuePairs",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Number of search column/value pairs; not the number of fields being written."
+      },
+      {
+        "name": "searchColumnName1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Name of a matching column; append a value for each search column."
+      },
+      {
+        "name": "searchValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Match value for the corresponding search column; multiple pairs narrow the match."
+      },
+      {
+        "name": "columnToUpdate1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Destination column to write; additional destination/value pairs may follow."
+      },
+      {
+        "name": "updatedValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value written to the corresponding destination column."
+      }
+    ],
+    "syntax": "UpdateData(dataExt, columnValuePairs, searchColumnName1, searchValue1, [searchColumnName2, searchValue2,] columnToUpdate1, updatedValue1, [columnToUpdate2, updateValue2])"
+  },
+  {
+    "name": "UpdateDE",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/UpdateDE.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-update-de.html",
+    "official_sha256": "a6b01ba0bce651fe992f51af41a60fbb9e405163d0745bdb85da34183a2e4bf2",
+    "parameters": [
+      {
+        "name": "dataExt",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Data extension name; not its external key. Claim functions require a literal name."
+      },
+      {
+        "name": "columnValuePairs",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Number of search column/value pairs; not the number of fields being written."
+      },
+      {
+        "name": "searchColumnName1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Name of a matching column; append a value for each search column."
+      },
+      {
+        "name": "searchValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Match value for the corresponding search column; multiple pairs narrow the match."
+      },
+      {
+        "name": "columnToUpdate1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Destination column to write; additional destination/value pairs may follow."
+      },
+      {
+        "name": "updatedValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value written to the corresponding destination column."
+      }
+    ],
+    "syntax": "UpdateDE(dataExt, columnValuePairs, searchColumnName1, searchValue1, [searchColumnName2, searchValue2,] columnToUpdate1, updatedValue1, [columnToUpdate2, updateValue2])"
+  },
+  {
+    "name": "UpsertData",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/UpsertData.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-upsert-data.html",
+    "official_sha256": "44665166e616baef526340f155dc565099b59c34a06408a29c155fef21c45b89",
+    "parameters": [
+      {
+        "name": "dataExt",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Data extension name; not its external key. Claim functions require a literal name."
+      },
+      {
+        "name": "columnValuePairs",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Number of search column/value pairs; not the number of fields being written."
+      },
+      {
+        "name": "searchColumnName1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Name of a matching column; append a value for each search column."
+      },
+      {
+        "name": "searchValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Match value for the corresponding search column; multiple pairs narrow the match."
+      },
+      {
+        "name": "columnToUpsert1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Destination column to write; additional destination/value pairs may follow."
+      },
+      {
+        "name": "upsertedValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value written to the corresponding destination column."
+      }
+    ],
+    "syntax": "UpsertData(dataExt, columnValuePairs, searchColumnName1, searchValue1, [searchColumnName2, searchValue2,] columnToUpsert1, upsertedValue1, [columnToUpsert2, upsertedValue2])"
+  },
+  {
+    "name": "UpsertDE",
+    "category": "Data Extension",
+    "kind": "function",
+    "path": "docs/functions/data-extension/UpsertDE.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-data-extension/mc-ampscript-reference-data-extension-upsert-de.html",
+    "official_sha256": "db785eb30f7cbc86dacd9fa8ddd05e19bca159b2a11fb2f4ede698f3e04124b0",
+    "parameters": [
+      {
+        "name": "dataExt",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Data extension name; not its external key. Claim functions require a literal name."
+      },
+      {
+        "name": "columnValuePairs",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Number of search column/value pairs; not the number of fields being written."
+      },
+      {
+        "name": "searchColumnName1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Name of a matching column; append a value for each search column."
+      },
+      {
+        "name": "searchValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Match value for the corresponding search column; multiple pairs narrow the match."
+      },
+      {
+        "name": "columnToUpsert1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Destination column to write; additional destination/value pairs may follow."
+      },
+      {
+        "name": "upsertedValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value written to the corresponding destination column."
+      }
+    ],
+    "syntax": "UpsertDE(dataExt, columnValuePairs, searchColumnName1, searchValue1, [searchColumnName2, searchValue2,] columnToUpsert1, upsertedValue1, [columnToUpsert2, upsertedValue2])"
+  },
+  {
+    "name": "DateAdd",
+    "category": "Date Time",
+    "kind": "function",
+    "path": "docs/functions/date-time/DateAdd.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-date-add.html",
+    "official_sha256": "d1847d6c698895405311811ea73ac88b2ca0210346b838d17c8abee461ec0c39",
+    "parameters": [
+      {
+        "name": "date",
+        "type": "date",
+        "requirement": "Required",
+        "description": "Input date/datetime before adding the interval."
+      },
+      {
+        "name": "amountToAdd",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Signed numeric interval; a negative amount subtracts time."
+      },
+      {
+        "name": "unitToAdd",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Date unit/component: Y year, M month, D day, H hour, MI minute."
+      }
+    ],
+    "syntax": "DateAdd(date, amountToAdd, unitToAdd)"
+  },
+  {
+    "name": "DateDiff",
+    "category": "Date Time",
+    "kind": "function",
+    "path": "docs/functions/date-time/DateDiff.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-date-diff.html",
+    "official_sha256": "744d14855606fae66cbe6e6c550969b77ac78c7b72a6b428b8dd3efdbb7b74b3",
+    "parameters": [
+      {
+        "name": "startDate",
+        "type": "date",
+        "requirement": "Required",
+        "description": "Beginning datetime for the difference calculation."
+      },
+      {
+        "name": "endDate",
+        "type": "date",
+        "requirement": "Required",
+        "description": "Ending datetime; the calculation subtracts startDate from this value."
+      },
+      {
+        "name": "unitOfDifference",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Date unit/component: Y year, M month, D day, H hour, MI minute."
+      }
+    ],
+    "syntax": "DateDiff(startDate, endDate, unitOfDifference)"
+  },
+  {
+    "name": "DateParse",
+    "category": "Date Time",
+    "kind": "function",
+    "path": "docs/functions/date-time/DateParse.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-date-parse.html",
+    "official_sha256": "fc5c69e05fbba18aea56a70d086790795b42b7cc95a15db397d78cb316c77890",
+    "parameters": [
+      {
+        "name": "dateString",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Parseable date/timestamp string; ISO notation avoids regional ambiguity."
+      },
+      {
+        "name": "boolUseUtc",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true requests UTC; false (default) uses the Business Unit local setting."
+      }
+    ],
+    "syntax": "DateParse(dateString, boolUseUtc)"
+  },
+  {
+    "name": "DatePart",
+    "category": "Date Time",
+    "kind": "function",
+    "path": "docs/functions/date-time/DatePart.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-date-part.html",
+    "official_sha256": "0131c80fee3f8b8844c9b1be0ed721b8c019a4282723c75ca9bd1942a0d7e756",
+    "parameters": [
+      {
+        "name": "dateString",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Parseable date/timestamp string; ISO notation avoids regional ambiguity."
+      },
+      {
+        "name": "datePart",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Date unit/component: Y year, M month, D day, H hour, MI minute."
+      }
+    ],
+    "syntax": "DatePart(dateString, datePart)"
+  },
+  {
+    "name": "GetSendTime",
+    "category": "Date Time",
+    "kind": "function",
+    "path": "docs/functions/date-time/GetSendTime.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-get-send-time.html",
+    "official_sha256": "0cd772b3ddf845e985b09f8e5a5e87487fa34e816222274aa8ccc743e2846286",
+    "parameters": [
+      {
+        "name": "boolAllSubscribers",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true requests job start/publish time; false (default) requests subscriber completion time, subject to rendering context."
+      }
+    ],
+    "syntax": "GetSendTime(boolAllSubscribers)"
+  },
+  {
+    "name": "LocalDateToSystemDate",
+    "category": "Date Time",
+    "kind": "function",
+    "path": "docs/functions/date-time/LocalDateToSystemDate.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-local-date-to-system-date.html",
+    "official_sha256": "52bea8594fa2302d9203b5feb3d4777f117582d97eb88c9ca7fa59c495f9a922",
+    "parameters": [
+      {
+        "name": "timeToConvert",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Timestamp expressed in the BU local timezone."
+      }
+    ],
+    "syntax": "LocalDateToSystemDate(timeToConvert)"
+  },
+  {
+    "name": "Now",
+    "category": "Date Time",
+    "kind": "function",
+    "path": "docs/functions/date-time/Now.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-now.html",
+    "official_sha256": "b88c07bec5845917cf4549b27ce446e113c5a47fbde291ce537b48ac0765ef09",
+    "parameters": [
+      {
+        "name": "boolPreserveEmailSentTime",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true preserves subscriber send time where applicable; false (default) uses current time. CloudPages ignores the flag."
+      }
+    ],
+    "syntax": "Now(boolPreserveEmailSentTime)"
+  },
+  {
+    "name": "SystemDateToLocalDate",
+    "category": "Date Time",
+    "kind": "function",
+    "path": "docs/functions/date-time/SystemDateToLocalDate.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-system-date-to-local-date.html",
+    "official_sha256": "5e49a946537d5938c7e21a1a802f84e08ba59c5ecd3c8f0f191c2ed5dc470569",
+    "parameters": [
+      {
+        "name": "systemTime",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Timestamp expressed in Engagement system time (CST without daylight saving)."
+      }
+    ],
+    "syntax": "SystemDateToLocalDate(systemTime)"
+  },
+  {
+    "name": "Base64Decode",
+    "category": "Encryption",
+    "kind": "function",
+    "path": "docs/functions/encryption/Base64Decode.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-base64-decode.html",
+    "official_sha256": "0719aaf48becc9d3fa62e543b022d4fa4127056c67382117e2499b11accbd35f",
+    "parameters": [
+      {
+        "name": "stringToDecode",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Base64 text to decode."
+      },
+      {
+        "name": "characterEncoding",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Character encoding: ASCII, UTF-7, UTF-8, UTF-16, or UTF-32. Specify explicitly for predictable round trips."
+      },
+      {
+        "name": "abortSendOnFail",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "Email decode-error behavior: 1 (default) aborts; 0 continues."
+      }
+    ],
+    "syntax": "Base64Decode(stringToDecode, [characterEncoding], [abortSendOnFail])"
+  },
+  {
+    "name": "Base64Encode",
+    "category": "Encryption",
+    "kind": "function",
+    "path": "docs/functions/encryption/Base64Encode.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-base64-encode.html",
+    "official_sha256": "f7c26d840d28a76350e26b158153563730917f52313875e9c251d5636e6c2bc2",
+    "parameters": [
+      {
+        "name": "stringToEncode",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Plain text to encode as Base64."
+      },
+      {
+        "name": "characterEncoding",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Character encoding: ASCII, UTF-7, UTF-8, UTF-16, or UTF-32. Specify explicitly for predictable round trips."
+      }
+    ],
+    "syntax": "Base64Encode(stringToEncode, characterEncoding)"
+  },
+  {
+    "name": "DecryptSymmetric",
+    "category": "Encryption",
+    "kind": "function",
+    "path": "docs/functions/encryption/DecryptSymmetric.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-encryption/mc-ampscript-reference-encryption-decrypt-symmetric.html",
+    "official_sha256": "812309c92088f8f4ff6099f582e06193163e5ef41c7d027899398767397b4ef3",
+    "parameters": [
+      {
+        "name": "encryptedData",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Ciphertext produced with matching algorithm, password, salt, and IV."
+      },
+      {
+        "name": "encryptionAlgorithm",
+        "type": "string",
+        "requirement": "Required",
+        "description": "aes, des, or tripledes; DES/TripleDES mode and padding options must match on decrypt."
+      },
+      {
+        "name": "passwordExternalKey",
+        "type": "string",
+        "requirement": "Required position; null allowed for unused key/value alternative",
+        "description": "Key Management password external key; null when passing a direct password instead."
+      },
+      {
+        "name": "passwordValue",
+        "type": "string",
+        "requirement": "Required position; null allowed for unused key/value alternative",
+        "description": "Direct password value; null when using passwordExternalKey."
+      },
+      {
+        "name": "saltExternalKey",
+        "type": "string",
+        "requirement": "Required position; null allowed for unused key/value alternative",
+        "description": "Key Management salt external key; null when passing direct salt."
+      },
+      {
+        "name": "saltValue",
+        "type": "string",
+        "requirement": "Required position; null allowed for unused key/value alternative",
+        "description": "Direct salt: 8 bytes represented by 16 hex characters; null when using a key reference."
+      },
+      {
+        "name": "ivExternalKey",
+        "type": "string",
+        "requirement": "Required position; null allowed for unused key/value alternative",
+        "description": "Key Management IV external key; null when passing a direct IV."
+      },
+      {
+        "name": "ivValue",
+        "type": "string",
+        "requirement": "Required position; null allowed for unused key/value alternative",
+        "description": "Direct IV: 16 bytes represented by 32 hex characters; null when using a key reference."
+      }
+    ],
+    "syntax": "DecryptSymmetric(encryptedData, encryptionAlgorithm, passwordExternalKey, passwordValue, saltExternalKey, saltValue, ivExternalKey, ivValue)"
+  },
+  {
+    "name": "EncryptSymmetric",
+    "category": "Encryption",
+    "kind": "function",
+    "path": "docs/functions/encryption/EncryptSymmetric.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-encryption/mc-ampscript-reference-encryption-encrypt-symmetric.html",
+    "official_sha256": "2f0474c5469640709dac84e608532891fc7b0f9ddb6363d20793d714a93a5836",
+    "parameters": [
+      {
+        "name": "data",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Plaintext input to encrypt."
+      },
+      {
+        "name": "encryptionAlgorithm",
+        "type": "string",
+        "requirement": "Required",
+        "description": "aes, des, or tripledes; DES/TripleDES mode and padding options must match on decrypt."
+      },
+      {
+        "name": "passwordExternalKey",
+        "type": "string",
+        "requirement": "Required position; null allowed for unused key/value alternative",
+        "description": "Key Management password external key; null when passing a direct password instead."
+      },
+      {
+        "name": "passwordValue",
+        "type": "string",
+        "requirement": "Required position; null allowed for unused key/value alternative",
+        "description": "Direct password value; null when using passwordExternalKey."
+      },
+      {
+        "name": "saltExternalKey",
+        "type": "string",
+        "requirement": "Required position; null allowed for unused key/value alternative",
+        "description": "Key Management salt external key; null when passing direct salt."
+      },
+      {
+        "name": "saltValue",
+        "type": "string",
+        "requirement": "Required position; null allowed for unused key/value alternative",
+        "description": "Direct salt: 8 bytes represented by 16 hex characters; null when using a key reference."
+      },
+      {
+        "name": "ivExternalKey",
+        "type": "string",
+        "requirement": "Required position; null allowed for unused key/value alternative",
+        "description": "Key Management IV external key; null when passing a direct IV."
+      },
+      {
+        "name": "ivValue",
+        "type": "string",
+        "requirement": "Required position; null allowed for unused key/value alternative",
+        "description": "Direct IV: 16 bytes represented by 32 hex characters; null when using a key reference."
+      }
+    ],
+    "syntax": "EncryptSymmetric(data, encryptionAlgorithm, passwordExternalKey, passwordValue, saltExternalKey, saltValue, ivExternalKey, ivValue)"
+  },
+  {
+    "name": "GUID",
+    "category": "Encryption",
+    "kind": "function",
+    "path": "docs/functions/encryption/GUID.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-guid.html",
+    "official_sha256": "2297559c7c97a7aebd96ba482ef341c885ed70dd87a183613acf40209d26cb44",
+    "parameters": [],
+    "syntax": "GUID()"
+  },
+  {
+    "name": "MD5",
+    "category": "Encryption",
+    "kind": "function",
+    "path": "docs/functions/encryption/MD5.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-encryption/mc-ampscript-reference-encryption-md5.html",
+    "official_sha256": "0c5a9f64718d995b701059b4d1fd3a774e42a9ad43983d0493541dbd675969a1",
+    "parameters": [
+      {
+        "name": "stringToConvert",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Text whose encoded bytes are hashed."
+      },
+      {
+        "name": "charSet",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "UTF-8 (default) or UTF-16; different encodings produce different byte sequences."
+      }
+    ],
+    "syntax": "MD5(stringToConvert, charSet)"
+  },
+  {
+    "name": "SHA1",
+    "category": "Encryption",
+    "kind": "function",
+    "path": "docs/functions/encryption/SHA1.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-encryption/mc-ampscript-reference-encryption-sha1.html",
+    "official_sha256": "1362d34dee62d6b5ae975a1c25efe1dd0d2cda56184f1b405117d3a289194786",
+    "parameters": [
+      {
+        "name": "stringToConvert",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Text whose encoded bytes are hashed."
+      },
+      {
+        "name": "charSet",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "UTF-8 (default) or UTF-16; different encodings produce different byte sequences."
+      }
+    ],
+    "syntax": "SHA1(stringToConvert, charSet)"
+  },
+  {
+    "name": "SHA256",
+    "category": "Encryption",
+    "kind": "function",
+    "path": "docs/functions/encryption/SHA256.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-encryption/mc-ampscript-reference-encryption-sha256.html",
+    "official_sha256": "91387f315f058c8b49e219a5dac779889febc5845e882924cabae32deddd4299",
+    "parameters": [
+      {
+        "name": "stringToConvert",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Text whose encoded bytes are hashed."
+      },
+      {
+        "name": "charSet",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "UTF-8 (default) or UTF-16; different encodings produce different byte sequences."
+      }
+    ],
+    "syntax": "SHA256(stringToConvert, charSet)"
+  },
+  {
+    "name": "HTTPGet",
+    "category": "HTTP",
+    "kind": "function",
+    "path": "docs/functions/http/HTTPGet.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-get.html",
+    "official_sha256": "7e1e71ee2e7088a1e395e32f6cb6812be6be9af7e6c8a59105910b4522e4e252",
+    "parameters": [
+      {
+        "name": "httpGetUrl",
+        "type": "string",
+        "requirement": "Required",
+        "description": "HTTP(S) endpoint URL using standard port 80 or 443."
+      },
+      {
+        "name": "boolContinueOnError",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true continues on HTTP GET errors; false (default) stops processing on error."
+      },
+      {
+        "name": "enumAllowEmptyContent",
+        "type": "integer",
+        "requirement": "Optional",
+        "description": "Empty-response policy: 0 allow (default), 1 raise an error, 2 skip subscriber."
+      },
+      {
+        "name": "functionStatusOutput",
+        "type": "integer",
+        "requirement": "Output variable; pass a variable when used",
+        "description": "Output variable with function status, not HTTP status: 0, -1, -2, or -3; see errors below."
+      }
+    ],
+    "syntax": "HTTPGet(httpGetUrl, [boolContinueOnError], [enumAllowEmptyContent], [functionStatusOutput])"
+  },
+  {
+    "name": "HTTPPost",
+    "category": "HTTP",
+    "kind": "function",
+    "path": "docs/functions/http/HTTPPost.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-post.html",
+    "official_sha256": "66dbc7dc91229cfdb7dbf9376e86b6c879c7d9a3be23cab7f3b89a3f2dbf64f2",
+    "parameters": [
+      {
+        "name": "urlEndpoint",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Destination HTTP(S) URL on port 80/443; use an owned test endpoint."
+      },
+      {
+        "name": "contentTypeHeader",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Request MIME type, for example application/json."
+      },
+      {
+        "name": "contentToPost",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Request-body string in the declared content type."
+      },
+      {
+        "name": "response",
+        "type": "string",
+        "requirement": "Output variable (required)",
+        "description": "Output variable for response text; inspect together with the function\u2019s HTTP-status return."
+      },
+      {
+        "name": "headerName1",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Optional additional HTTP header name; repeat header/value pairs as needed."
+      },
+      {
+        "name": "headerValue1",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Value for the corresponding additional HTTP header."
+      }
+    ],
+    "syntax": "HttpPost(urlEndpoint, contentTypeHeader, contentToPost, response, headerName1, headerValue1, [headerName2, headerValue2...] )"
+  },
+  {
+    "name": "HTTPPost2",
+    "category": "HTTP",
+    "kind": "function",
+    "path": "docs/functions/http/HTTPPost2.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-post2.html",
+    "official_sha256": "8a07ab6d5d4ef769e1f0b7a85c75aa88b68eeaf87bf9a7ded5c24fcbbf9865bf",
+    "parameters": [
+      {
+        "name": "urlEndpoint",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Destination HTTP(S) URL on port 80/443; use an owned test endpoint."
+      },
+      {
+        "name": "contentTypeHeader",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Request MIME type, for example application/json."
+      },
+      {
+        "name": "contentToPost",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Request-body string in the declared content type."
+      },
+      {
+        "name": "boolExceptionOnError",
+        "type": "boolean",
+        "requirement": "Required position",
+        "description": "true raises an HTTP error; false allows handling the result in subsequent code."
+      },
+      {
+        "name": "response",
+        "type": "variable",
+        "requirement": "Output variable; pass a variable when used",
+        "description": "Output variable for response text; inspect together with the function\u2019s HTTP-status return."
+      },
+      {
+        "name": "responseRowSet",
+        "type": "variable",
+        "requirement": "Output variable; pass a variable when used",
+        "description": "Output variable receiving response data as a rowset."
+      },
+      {
+        "name": "headerName1",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Optional additional HTTP header name; repeat header/value pairs as needed."
+      },
+      {
+        "name": "headerValue1",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Value for the corresponding additional HTTP header."
+      }
+    ],
+    "syntax": "HttpPost2(urlEndpoint, contentTypeHeader, contentToPost, boolExceptionOnError, response, responseRowSet, headerName1, headerValue1, [headerName2, headerValue2...] )"
+  },
+  {
+    "name": "HTTPRequestHeader",
+    "category": "HTTP",
+    "kind": "function",
+    "path": "docs/functions/http/HTTPRequestHeader.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-request-header.html",
+    "official_sha256": "f973b7de068746c7ba34b7e6abafcbb0a6b873b39918cbc38e34eba5a892eeca",
+    "parameters": [
+      {
+        "name": "headerToRetrieve",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Standard inbound HTTP header name, for example User-Agent."
+      }
+    ],
+    "syntax": "HttpRequestHeader(headerToRetrieve)"
+  },
+  {
+    "name": "IsCHTMLBrowser",
+    "category": "HTTP",
+    "kind": "function",
+    "path": "docs/functions/http/IsCHTMLBrowser.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-is-chtml-browser.html",
+    "official_sha256": "cb2c99b3438b873ab83175c2bc3ba2165d5ec9b2cd365b9d5a31e5db4adbd782",
+    "parameters": [
+      {
+        "name": "userAgentHeader",
+        "type": "string",
+        "requirement": "Required",
+        "description": "User-agent string to test for legacy CHTML support."
+      }
+    ],
+    "syntax": "IsChtmlBrowser(userAgentHeader)"
+  },
+  {
+    "name": "RedirectTo",
+    "category": "HTTP",
+    "kind": "function",
+    "path": "docs/functions/http/RedirectTo.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-redirect-to.html",
+    "official_sha256": "d87b8b7eb5c50fdd127eb9e55915f5b0275af51b95f6a12e7b3e15db8f77635f",
+    "parameters": [
+      {
+        "name": "targetUrl",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Trusted destination URL; behavior differs between email-link resolution and landing-page redirect."
+      }
+    ],
+    "syntax": "RedirectTo(targetUrl)"
+  },
+  {
+    "name": "URLEncode",
+    "category": "HTTP",
+    "kind": "function",
+    "path": "docs/functions/http/URLEncode.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-url-encode.html",
+    "official_sha256": "a01cc32bbcf685fee59c439724e98ac06a3970e3579783e43d64f5982fcc0383",
+    "parameters": [
+      {
+        "name": "urlToEncode",
+        "type": "string",
+        "requirement": "Required",
+        "description": "URL or component text to encode according to the two boolean flags."
+      },
+      {
+        "name": "boolEncodeAllChars",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true encodes unsafe parameter characters; false (default) encodes only spaces as %20."
+      },
+      {
+        "name": "boolEncodeAllStrings",
+        "type": "boolean",
+        "requirement": "Optional",
+        "description": "true permits encoding an arbitrary string; false (default) only encodes URL-parameter portions."
+      }
+    ],
+    "syntax": "URLEncode(urlToEncode, boolEncodeAllChars, boolEncodeAllStrings)"
+  },
+  {
+    "name": "WrapLongURL",
+    "category": "HTTP",
+    "kind": "function",
+    "path": "docs/functions/http/WrapLongURL.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-http/mc-ampscript-reference-http-wrap-long-url.html",
+    "official_sha256": "d056b61b0a48b1ecace15e18d2ff422b72f2d0473ed236ce5d377ce047a60efd",
+    "parameters": [
+      {
+        "name": "urlToShorten",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Long target URL for the platform shortening service."
+      }
+    ],
+    "syntax": "WrapLongURL(urlToShorten)"
+  },
+  {
+    "name": "Add",
+    "category": "Math",
+    "kind": "function",
+    "path": "docs/functions/math/Add.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-math/mc-ampscript-reference-math-add.html",
+    "official_sha256": "06d55b0c7e457f1d6afc544137516231d97d90e229c398edd88ec8ae9d8fc464",
+    "parameters": [
+      {
+        "name": "number1",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Numeric operand; the two operands are added or multiplied."
+      },
+      {
+        "name": "number2",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Numeric operand; the two operands are added or multiplied."
+      }
+    ],
+    "syntax": "Add(number1, number2)"
+  },
+  {
+    "name": "Divide",
+    "category": "Math",
+    "kind": "function",
+    "path": "docs/functions/math/Divide.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-math/mc-ampscript-reference-math-divide.html",
+    "official_sha256": "1f7306484821f06746e5d67283d9f8551b3db82b4c8cc379270d7d9efe7ce896",
+    "parameters": [
+      {
+        "name": "dividend",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Number being divided."
+      },
+      {
+        "name": "divisor",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Nonzero number to divide by."
+      }
+    ],
+    "syntax": "Divide(dividend, divisor)"
+  },
+  {
+    "name": "FormatCurrency",
+    "category": "Math",
+    "kind": "function",
+    "path": "docs/functions/math/FormatCurrency.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-formatCurrency.html",
+    "official_sha256": "b5cd9fc26d7d68b3d682812d901c8158b5b1923bbfce2a95a51f0a8d47f21417",
+    "parameters": [
+      {
+        "name": "number",
+        "type": "string or number",
+        "requirement": "Required",
+        "description": "Numeric input; use a period decimal separator rather than a localized display string."
+      },
+      {
+        "name": "cultureCode",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Locale controlling display conventions, such as en_US; does not perform currency conversion."
+      },
+      {
+        "name": "decimalPlaces",
+        "type": "number",
+        "requirement": "Optional",
+        "description": "Displayed fractional digits; defaults to 2 for FormatCurrency."
+      },
+      {
+        "name": "currencySymbol",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Explicit display-symbol override; supply decimalPlaces before this argument."
+      }
+    ],
+    "syntax": "FormatCurrency(number, cultureCode, decimalPlaces, currencySymbol)"
+  },
+  {
+    "name": "FormatNumber",
+    "category": "Math",
+    "kind": "function",
+    "path": "docs/functions/math/FormatNumber.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-formatNumber.html",
+    "official_sha256": "940436ae67433f205c71b0afa09b45e0ac1544dada5fa92c269ab18698a1b05c",
+    "parameters": [
+      {
+        "name": "number",
+        "type": "string or number",
+        "requirement": "Required",
+        "description": "Numeric input; use a period decimal separator rather than a localized display string."
+      },
+      {
+        "name": "formatType",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Numeric format code with optional precision, for example N2 or P1."
+      },
+      {
+        "name": "cultureCode",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Locale controlling display conventions, such as en_US; does not perform currency conversion."
+      }
+    ],
+    "syntax": "FormatNumber(number, formatType, cultureCode)"
+  },
+  {
+    "name": "Mod",
+    "category": "Math",
+    "kind": "function",
+    "path": "docs/functions/math/Mod.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-math/mc-ampscript-reference-math-mod.html",
+    "official_sha256": "e8e6f258257d6252d8304294cd95c4e3bd05aefb76640ca37263461f24d67e6b",
+    "parameters": [
+      {
+        "name": "dividend",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Number being divided."
+      },
+      {
+        "name": "divisor",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Nonzero number to divide by."
+      }
+    ],
+    "syntax": "Mod(dividend, divisor)"
+  },
+  {
+    "name": "Multiply",
+    "category": "Math",
+    "kind": "function",
+    "path": "docs/functions/math/Multiply.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-math/mc-ampscript-reference-math-multiply.html",
+    "official_sha256": "2f1189bce6f5deac8392271c27d4de59ca50eb0339ab4c87a5e8ff39d74a5458",
+    "parameters": [
+      {
+        "name": "number1",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Numeric operand; the two operands are added or multiplied."
+      },
+      {
+        "name": "number2",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Numeric operand; the two operands are added or multiplied."
+      }
+    ],
+    "syntax": "Multiply(number1, number2)"
+  },
+  {
+    "name": "Random",
+    "category": "Math",
+    "kind": "function",
+    "path": "docs/functions/math/Random.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-random.html",
+    "official_sha256": "97cc0e32b6ca4b071524c4c0412191a027503cb6bb64c1f06e236f3be1afdd74",
+    "parameters": [
+      {
+        "name": "lowerBound",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Inclusive lower/upper integer bound for the random result."
+      },
+      {
+        "name": "upperBound",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Inclusive lower/upper integer bound for the random result."
+      }
+    ],
+    "syntax": "Random(lowerBound, upperBound)"
+  },
+  {
+    "name": "Subtract",
+    "category": "Math",
+    "kind": "function",
+    "path": "docs/functions/math/Subtract.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-math/mc-ampscript-reference-math-subtract.html",
+    "official_sha256": "b6b53195bad0bf3823df3f42407d428f4fdaa73179574f9e9a48f2725c28876d",
+    "parameters": [
+      {
+        "name": "minuend",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Starting number before subtraction."
+      },
+      {
+        "name": "subtrahend",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Number subtracted from the starting number."
+      }
+    ],
+    "syntax": "Subtract(minuend, subtrahend)"
+  },
+  {
+    "name": "AddMscrmListMember",
+    "category": "Microsoft Dynamics CRM",
+    "kind": "function",
+    "path": "docs/functions/microsoft-dynamics-crm/AddMscrmListMember.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-add-list-member.html",
+    "official_sha256": "3db71eecca5d9b4cfaa7220a6d2d38baf768c81dc6c6afd9b13958619cc0895b",
+    "parameters": [
+      {
+        "name": "recordGuid",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Dynamics GUID of an existing record."
+      },
+      {
+        "name": "listGuid",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Dynamics GUID of the destination marketing list."
+      }
+    ],
+    "syntax": "AddMscrmListMember(recordGuid, listGuid)"
+  },
+  {
+    "name": "CreateMscrmRecord",
+    "category": "Microsoft Dynamics CRM",
+    "kind": "function",
+    "path": "docs/functions/microsoft-dynamics-crm/CreateMscrmRecord.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-create-record.html",
+    "official_sha256": "7d068f50e3a99d94b18d78a586f5b23a2361b3aee49cb7d563b160f40f472a22",
+    "parameters": [
+      {
+        "name": "entityName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Dynamics logical entity name, such as account or contact."
+      },
+      {
+        "name": "numFields",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Count of field/attribute name-value pairs that follow; must match the supplied pairs."
+      },
+      {
+        "name": "attributeName1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Dynamics logical attribute name to populate; repeat with its value for additional fields."
+      },
+      {
+        "name": "attributeValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value for the corresponding Dynamics attribute."
+      }
+    ],
+    "syntax": "CreateMscrmRecord(entityName, numFields, attributeName1, attributeValue1, [attributeName2, attributeValue2] ...)"
+  },
+  {
+    "name": "DescribeMscrmEntities",
+    "category": "Microsoft Dynamics CRM",
+    "kind": "function",
+    "path": "docs/functions/microsoft-dynamics-crm/DescribeMscrmEntities.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-describe-entities.html",
+    "official_sha256": "ee9e5b8fd14872b07b99d75b1ce3e612bacaa678320a1cbbdb206cc9211f262b",
+    "parameters": [],
+    "syntax": "DescribeMscrmEntities()"
+  },
+  {
+    "name": "DescribeMscrmEntityAttributes",
+    "category": "Microsoft Dynamics CRM",
+    "kind": "function",
+    "path": "docs/functions/microsoft-dynamics-crm/DescribeMscrmEntityAttributes.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-describe-entity-attributes.html",
+    "official_sha256": "95994e3a291d3196bcce7e05ce094241e241cb1d20593fb572b591cb8f625a38",
+    "parameters": [
+      {
+        "name": "entityName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Dynamics logical entity name, such as account or contact."
+      }
+    ],
+    "syntax": "DescribeMscrmEntityAttributes(entityName)"
+  },
+  {
+    "name": "RetrieveMscrmRecords",
+    "category": "Microsoft Dynamics CRM",
+    "kind": "function",
+    "path": "docs/functions/microsoft-dynamics-crm/RetrieveMscrmRecords.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-retrieve-records.html",
+    "official_sha256": "97dad52501b3c8acdcd894926dc096083f7bcd933e4168da906455938d924ad6",
+    "parameters": [
+      {
+        "name": "entityName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Dynamics logical entity name, such as account or contact."
+      },
+      {
+        "name": "fieldsToRetrieve",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Comma-separated API/logical field names to include in returned records."
+      },
+      {
+        "name": "queryFieldName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Field name used by a retrieval condition."
+      },
+      {
+        "name": "queryFieldOperator",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Comparison operator supported by the connector, for example =."
+      },
+      {
+        "name": "queryFieldValue",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Match value for the retrieval condition; additional Salesforce condition triples are ANDed."
+      }
+    ],
+    "syntax": "RetrieveMscrmRecords(entityName, fieldsToRetrieve, queryFieldName, queryFieldOperator, queryFieldValue)"
+  },
+  {
+    "name": "RetrieveMscrmRecordsFetchXML",
+    "category": "Microsoft Dynamics CRM",
+    "kind": "function",
+    "path": "docs/functions/microsoft-dynamics-crm/RetrieveMscrmRecordsFetchXML.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-retrieve-records-fetch-xml.html",
+    "official_sha256": "672b71a6f88de58becb1cdf4f1deed032cdf6fdf3927647cfb259f4d34cda5e6",
+    "parameters": [
+      {
+        "name": "fetchXmlQuery",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Complete Dynamics FetchXML query string."
+      }
+    ],
+    "syntax": "RetrieveMscrmRecordsFetchXML(fetchXmlQuery)"
+  },
+  {
+    "name": "SetStateMscrmRecord",
+    "category": "Microsoft Dynamics CRM",
+    "kind": "function",
+    "path": "docs/functions/microsoft-dynamics-crm/SetStateMscrmRecord.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-set-state-record.html",
+    "official_sha256": "a9d4de266f4996f796b2e34fb8d7c94d12308a5c5450b441d185a626f067b28c",
+    "parameters": [
+      {
+        "name": "recordGuid",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Dynamics GUID of an existing record."
+      },
+      {
+        "name": "entityName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Dynamics logical entity name, such as account or contact."
+      },
+      {
+        "name": "stateToSet",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Dynamics state: active or inactive for supported entities."
+      },
+      {
+        "name": "statusToSet",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Documented status value: 0, 1, or -1 to choose the default."
+      }
+    ],
+    "syntax": "SetStateMscrmRecord(recordGuid, entityName, stateToSet, statusToSet)"
+  },
+  {
+    "name": "UpdateMscrmRecords",
+    "category": "Microsoft Dynamics CRM",
+    "kind": "function",
+    "path": "docs/functions/microsoft-dynamics-crm/UpdateMscrmRecords.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-update-records.html",
+    "official_sha256": "fcc8a698f70701e690611e6cdd0578144a893c206d6f639dac5f2601cdcf6e50",
+    "parameters": [
+      {
+        "name": "entityName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Dynamics logical entity name, such as account or contact."
+      },
+      {
+        "name": "guidsToUpdate",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Comma-separated Dynamics record GUIDs to update."
+      },
+      {
+        "name": "attributeName1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Dynamics logical attribute name to populate; repeat with its value for additional fields."
+      },
+      {
+        "name": "attributeValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value for the corresponding Dynamics attribute."
+      }
+    ],
+    "syntax": "UpdateMscrmRecords(entityName, guidsToUpdate, attributeName1, attributeValue1, [attributeName2, attributeValue2] ... )"
+  },
+  {
+    "name": "UpsertMscrmRecord",
+    "category": "Microsoft Dynamics CRM",
+    "kind": "function",
+    "path": "docs/functions/microsoft-dynamics-crm/UpsertMscrmRecord.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-mscrm/mc-ampscript-reference-microsoft-dynamics-crm-upsert-record.html",
+    "official_sha256": "b9dc7edd1df5f053715b04c01b3b34b1c7746198c10672b3185a3d52425b9fe4",
+    "parameters": [
+      {
+        "name": "entityName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Dynamics logical entity name, such as account or contact."
+      },
+      {
+        "name": "sortField",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Dynamics logical field used to choose among matching records."
+      },
+      {
+        "name": "sortType",
+        "type": "string",
+        "requirement": "Required",
+        "description": "ASC or DESC ordering for record selection."
+      },
+      {
+        "name": "numPairsForFilter",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Number of attribute/value pairs in the filter group."
+      },
+      {
+        "name": "filterAttributeName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Filter attribute name or its matching value, respectively; repeat as pairs."
+      },
+      {
+        "name": "filterAttributeValue",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Filter attribute name or its matching value, respectively; repeat as pairs."
+      },
+      {
+        "name": "numPairsForUpdate",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Number of attribute/value pairs in the update group."
+      },
+      {
+        "name": "updateAttributeName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Destination attribute name or its new value, respectively; repeat as pairs."
+      },
+      {
+        "name": "updateAttributeValue",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Destination attribute name or its new value, respectively; repeat as pairs."
+      }
+    ],
+    "syntax": "UpsertMscrmRecord(entityName, sortField, sortType, numPairsForFilter, filterAttributeName, filterAttributeValue, numPairsForUpdate, updateAttributeName, updateAttributeValue)"
+  },
+  {
+    "name": "CreateSalesforceObject",
+    "category": "Salesforce",
+    "kind": "function",
+    "path": "docs/functions/salesforce/CreateSalesforceObject.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-salesforce/mc-ampscript-reference-salesforce-create-object.html",
+    "official_sha256": "5ff45c5c131dbe588e78552b9278ee751b629fc80589f6307e94b9b6e4b59e15",
+    "parameters": [
+      {
+        "name": "objectName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "SOAP type or Salesforce object API name, as appropriate to this function."
+      },
+      {
+        "name": "numFields",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Count of field/attribute name-value pairs that follow; must match the supplied pairs."
+      },
+      {
+        "name": "fieldName1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Salesforce field API name; append its value and any further field/value pairs."
+      },
+      {
+        "name": "fieldValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value for the associated Salesforce field."
+      }
+    ],
+    "syntax": "CreateSalesforceObject(objectName, numFields, fieldName1, fieldValue1, [fieldName2, fieldValue2] ... )"
+  },
+  {
+    "name": "LongSFID",
+    "category": "Salesforce",
+    "kind": "function",
+    "path": "docs/functions/salesforce/LongSFID.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-salesforce/mc-ampscript-reference-salesforce-long-sfid.html",
+    "official_sha256": "220481bb0ffb5187d62e595d643317304c348045d3b2179d6319c6af319193bb",
+    "parameters": [
+      {
+        "name": "shortSfid",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Valid 15-character Salesforce record identifier."
+      }
+    ],
+    "syntax": "LongSFID(shortSfid)"
+  },
+  {
+    "name": "RetrieveSalesforceJobSources",
+    "category": "Salesforce",
+    "kind": "function",
+    "path": "docs/functions/salesforce/RetrieveSalesforceJobSources.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-salesforce/mc-ampscript-reference-salesforce-retrieve-job-sources.html",
+    "official_sha256": "14be67d0a6866907336027468fc1b622a9eb05459d6068429bc85915993d7599",
+    "parameters": [
+      {
+        "name": "jobId",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Numeric job ID of a Salesforce send whose source audiences are required."
+      }
+    ],
+    "syntax": "RetrieveSalesforceJobSources(jobId)"
+  },
+  {
+    "name": "RetrieveSalesforceObjects",
+    "category": "Salesforce",
+    "kind": "function",
+    "path": "docs/functions/salesforce/RetrieveSalesforceObjects.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-salesforce/mc-ampscript-reference-salesforce-retrieve-objects.html",
+    "official_sha256": "326563f590c1f8fd6ce23a47f4a3616bf7f27b3b9ebd34ea81f4ab8ea833b5e6",
+    "parameters": [
+      {
+        "name": "objectName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "SOAP type or Salesforce object API name, as appropriate to this function."
+      },
+      {
+        "name": "fieldsToRetrieve",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Comma-separated API/logical field names to include in returned records."
+      },
+      {
+        "name": "queryFieldName1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Field name used by a retrieval condition."
+      },
+      {
+        "name": "queryFieldOperator1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Comparison operator supported by the connector, for example =."
+      },
+      {
+        "name": "queryFieldValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Match value for the retrieval condition; additional Salesforce condition triples are ANDed."
+      }
+    ],
+    "syntax": "RetrieveSalesforceObjects(objectName, fieldsToRetrieve, queryFieldName1, queryFieldOperator1, queryFieldValue1, [queryFieldName2, queryFieldOperator2, queryFieldValue2 ...])"
+  },
+  {
+    "name": "UpdateSingleSalesforceObject",
+    "category": "Salesforce",
+    "kind": "function",
+    "path": "docs/functions/salesforce/UpdateSingleSalesforceObject.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-salesforce/mc-ampscript-reference-salesforce-update-single-object.html",
+    "official_sha256": "94f73d5a8726a2e2de859f129ef1c8e61db42de325985fa08fcb383b85521cae",
+    "parameters": [
+      {
+        "name": "objectName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "SOAP type or Salesforce object API name, as appropriate to this function."
+      },
+      {
+        "name": "idToUpdate",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Salesforce record ID to update; confirm object and access permissions."
+      },
+      {
+        "name": "fieldName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Field name to read/write; Field also accepts ordinal 1 for an unnamed string-rowset column."
+      },
+      {
+        "name": "fieldValue",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value for the associated Salesforce field."
+      }
+    ],
+    "syntax": "UpdateSingleSalesforceObject(objectName, idToUpdate, fieldName, fieldValue)"
+  },
+  {
+    "name": "AuthenticatedEmployeeID",
+    "category": "Sites",
+    "kind": "function",
+    "path": "docs/functions/sites/AuthenticatedEmployeeID.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-authenticated-employee-id.html",
+    "official_sha256": "58813238088975d3a21949681b214ae6eeb2d627b29d5ef8b2a98ccd616d2b5b",
+    "parameters": [],
+    "syntax": "AuthenticatedEmployeeID()"
+  },
+  {
+    "name": "AuthenticatedEmployeeNotificationAddress",
+    "category": "Sites",
+    "kind": "function",
+    "path": "docs/functions/sites/AuthenticatedEmployeeNotificationAddress.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-authenticated-employee-notification-address.html",
+    "official_sha256": "3fb2228228769a2972116b6062c05fee599b7c80d952235b39898a87b78f0998",
+    "parameters": [],
+    "syntax": "AuthenticatedEmployeeNotificationAddress()"
+  },
+  {
+    "name": "AuthenticatedEmployeeUserName",
+    "category": "Sites",
+    "kind": "function",
+    "path": "docs/functions/sites/AuthenticatedEmployeeUserName.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-authenticated-employee-username.html",
+    "official_sha256": "5647a7a153850cbdec837d7be0ada5bc1f3b2a94d5faec83269c3fe7974c710b",
+    "parameters": [],
+    "syntax": "AuthenticatedEmployeeUserName()"
+  },
+  {
+    "name": "AuthenticatedEnterpriseID",
+    "category": "Sites",
+    "kind": "function",
+    "path": "docs/functions/sites/AuthenticatedEnterpriseID.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-authenticated-enterprise-id.html",
+    "official_sha256": "c5c8fd83435a318d04b702d91a0a1d8a5ecec3ea5cec6d1a190bbaa47c472c7d",
+    "parameters": [],
+    "syntax": "AuthenticatedEnterpriseID()"
+  },
+  {
+    "name": "AuthenticatedMemberID",
+    "category": "Sites",
+    "kind": "function",
+    "path": "docs/functions/sites/AuthenticatedMemberID.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-authenticated-member-id.html",
+    "official_sha256": "da913d082f2656319ecbae7d0ca1cddf5411d64f314bdfe09f73245f72eaeac9",
+    "parameters": [],
+    "syntax": "AuthenticatedMemberID()"
+  },
+  {
+    "name": "AuthenticatedMemberName",
+    "category": "Sites",
+    "kind": "function",
+    "path": "docs/functions/sites/AuthenticatedMemberName.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-authenticated-member-name.html",
+    "official_sha256": "13468c90a6b46b48aeedf20a330933985f0c223c09ed98393b209de4e82a4703",
+    "parameters": [],
+    "syntax": "AuthenticatedMemberName()"
+  },
+  {
+    "name": "CloudPagesURL",
+    "category": "Sites",
+    "kind": "function",
+    "path": "docs/functions/sites/CloudPagesURL.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-cloud-pages-url.html",
+    "official_sha256": "e844f31527452caf21f2b501852eae75c6eeea8642144cb89b8551fd940ef428",
+    "parameters": [
+      {
+        "name": "pageId",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Published landing-page/Microsite numeric ID in the relevant page system."
+      },
+      {
+        "name": "parameterName1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Custom query-parameter name; do not use platform-reserved names."
+      },
+      {
+        "name": "parameterValue1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Substitution value for WAT; query-parameter value for a page URL. Additional values/pairs follow in order."
+      }
+    ],
+    "syntax": "CloudPagesURL(pageId, [parameterName1, parameterValue1, ...])"
+  },
+  {
+    "name": "IsNullDefault",
+    "category": "Sites",
+    "kind": "function",
+    "path": "docs/functions/sites/IsNullDefault.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-is-null-default.html",
+    "official_sha256": "0cfdf1486820d9eb63843d6feb4d018c366038a678b363a9365f134bf9ceb841",
+    "parameters": [
+      {
+        "name": "nonNullValue",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Candidate Smart Capture value returned when it is not null."
+      },
+      {
+        "name": "nullValue",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Fallback returned when the candidate is null."
+      }
+    ],
+    "syntax": "IsNullDefault(nonNullValue, nullValue)"
+  },
+  {
+    "name": "LiveContentMicrositeURL",
+    "category": "Sites",
+    "kind": "function",
+    "path": "docs/functions/sites/LiveContentMicrositeURL.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-live-content-microsite-url.html",
+    "official_sha256": "6534f235b2c0c966f94e348e577a928b15397a89d2e225552c38b277d423a330",
+    "parameters": [
+      {
+        "name": "contentType",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Only coupon is supported for live-content Microsite links."
+      },
+      {
+        "name": "externalKey",
+        "type": "string",
+        "requirement": "Required",
+        "description": "External key of the published live coupon."
+      }
+    ],
+    "syntax": "LiveContentMicrositeURL(contentType, externalKey)"
+  },
+  {
+    "name": "MicrositeURL",
+    "category": "Sites",
+    "kind": "function",
+    "path": "docs/functions/sites/MicrositeURL.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-microsite-url.html",
+    "official_sha256": "641d59802737f46375f07edd0752ec5f459951984a277ef276ba639bd0a7b462",
+    "parameters": [
+      {
+        "name": "pageId",
+        "type": "number",
+        "requirement": "Required",
+        "description": "Published landing-page/Microsite numeric ID in the relevant page system."
+      },
+      {
+        "name": "parameterName1",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Custom query-parameter name; do not use platform-reserved names."
+      },
+      {
+        "name": "parameterValue1",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Substitution value for WAT; query-parameter value for a page URL. Additional values/pairs follow in order."
+      }
+    ],
+    "syntax": "MicrositeURL(pageId, parameterName1, parameterValue1, [parameterName2, parameterValue2] ... )"
+  },
+  {
+    "name": "QueryParameter",
+    "category": "Sites",
+    "kind": "function",
+    "path": "docs/functions/sites/QueryParameter.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-query-parameter.html",
+    "official_sha256": "42aa3b96bfd17e7a358ea3a8dc932427e132775b5e3b71c497aaf0e0c382164e",
+    "parameters": [
+      {
+        "name": "queryParameter",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Name of the request/form parameter to retrieve."
+      }
+    ],
+    "syntax": "QueryParameter(queryParameter)"
+  },
+  {
+    "name": "Redirect",
+    "category": "Sites",
+    "kind": "function",
+    "path": "docs/functions/sites/Redirect.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-redirect.html",
+    "official_sha256": "5c45e91614c1c729b850459f3beb3f871347f9126b331c16126d3d950b518e4b",
+    "parameters": [
+      {
+        "name": "redirectUrl",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Trusted destination URL; behavior differs between email-link resolution and landing-page redirect."
+      }
+    ],
+    "syntax": "Redirect(redirectUrl)"
+  },
+  {
+    "name": "RequestParameter",
+    "category": "Sites",
+    "kind": "function",
+    "path": "docs/functions/sites/RequestParameter.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-sites/mc-ampscript-reference-sites-request-parameter.html",
+    "official_sha256": "07e555b7db17ad9750c393223dce6673581851c090d854aa31273fc2c3e1120c",
+    "parameters": [
+      {
+        "name": "queryParameter",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Name of the request/form parameter to retrieve."
+      }
+    ],
+    "syntax": "RequestParameter(queryParameter)"
+  },
+  {
+    "name": "GetPublishedSocialContent",
+    "category": "Social",
+    "kind": "function",
+    "path": "docs/functions/social/GetPublishedSocialContent.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-social/mc-ampscript-reference-social-get-published-social-content.html",
+    "official_sha256": "e23e8c1ed7a806486b1c2968f4bb038d59239ebcc68d5c7c357f7175333ee54c",
+    "parameters": [
+      {
+        "name": "regionId",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Published Social Forward region identifier."
+      }
+    ],
+    "syntax": "GetPublishedSocialContent(regionId)"
+  },
+  {
+    "name": "GetSocialPublishURL",
+    "category": "Social",
+    "kind": "function",
+    "path": "docs/functions/social/GetSocialPublishURL.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-social/mc-ampscript-reference-social-get-social-publish-url.html",
+    "official_sha256": "9868d395dfbd1b3c8bb9ad7c7bdc70f8d93871c62f4d41ae198981ec3fd1d4c9",
+    "parameters": [
+      {
+        "name": "socialNetworkCode",
+        "type": "number/code",
+        "requirement": "Required",
+        "description": "Numeric network code from the official table, despite its generic string declaration."
+      },
+      {
+        "name": "contentRegion",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Published Social Forward region to share."
+      },
+      {
+        "name": "socialNetworkParamKey",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Optional network-specific parameter name or value; repeat in pairs."
+      },
+      {
+        "name": "socialNetworkParamValue",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Optional network-specific parameter name or value; repeat in pairs."
+      }
+    ],
+    "syntax": "GetSocialPublishURL(socialNetworkCode, contentRegion, socialNetworkParamKey, socialNetworkParamValue)"
+  },
+  {
+    "name": "GetSocialPublishURLByName",
+    "category": "Social",
+    "kind": "function",
+    "path": "docs/functions/social/GetSocialPublishURLByName.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-social/mc-ampscript-reference-social-get-social-publish-url-by-name.html",
+    "official_sha256": "058010c390303cdf4e17c6e1e6356653acd42bae9a2ccba3954343eece2986e6",
+    "parameters": [
+      {
+        "name": "socialNetworkName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Supported Social Forward network name, such as Facebook; verify service availability."
+      },
+      {
+        "name": "countryCode",
+        "type": "string",
+        "requirement": "Required",
+        "description": "ISO country code, for example US."
+      },
+      {
+        "name": "contentRegion",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Published Social Forward region to share."
+      },
+      {
+        "name": "socialNetworkParamKey",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Optional network-specific parameter name or value; repeat in pairs."
+      },
+      {
+        "name": "socialNetworkParamValue",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Optional network-specific parameter name or value; repeat in pairs."
+      }
+    ],
+    "syntax": "GetSocialPublishURLByName(socialNetworkName, countryCode, contentRegion, socialNetworkParamKey, socialNetworkParamValue)"
+  },
+  {
+    "name": "Char",
+    "category": "String",
+    "kind": "function",
+    "path": "docs/functions/string/Char.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-char.html",
+    "official_sha256": "d2a699432548aa3b43c63494b86cb7c8438f4db665ed840482dbd4c370710fb8",
+    "parameters": [
+      {
+        "name": "characterCode",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Character code for the character to emit."
+      },
+      {
+        "name": "numRepetitions",
+        "type": "number",
+        "requirement": "Optional",
+        "description": "Number of repetitions; default 1 when omitted."
+      }
+    ],
+    "syntax": "Char(characterCode, numRepetitions)"
+  },
+  {
+    "name": "Concat",
+    "category": "String",
+    "kind": "function",
+    "path": "docs/functions/string/Concat.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-concat.html",
+    "official_sha256": "824433a93a115c560305196a002c85e069fc631a61aea2708a104e1686a1decd",
+    "parameters": [
+      {
+        "name": "string1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Text fragment to join; additional fragments may follow."
+      },
+      {
+        "name": "string2",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Text fragment to join; additional fragments may follow."
+      }
+    ],
+    "syntax": "Concat(string1, string2, [string3], ...)"
+  },
+  {
+    "name": "Format",
+    "category": "String",
+    "kind": "function",
+    "path": "docs/functions/string/Format.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-format.html",
+    "official_sha256": "4eb08fdb18de8a2814a8827c53470f8ad16987d94ae220c73343ebd77b50b36a",
+    "parameters": [
+      {
+        "name": "input",
+        "type": "datetime, number, or string",
+        "requirement": "Required",
+        "description": "Date, number, or text value to format."
+      },
+      {
+        "name": "outputFormat",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Standard or custom display-format pattern for the chosen data type."
+      },
+      {
+        "name": "dataFormat",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Date or Number; specify explicitly to avoid input-type inference."
+      },
+      {
+        "name": "cultureCode",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Locale controlling display conventions, such as en_US; does not perform currency conversion."
+      }
+    ],
+    "syntax": "Format(input, outputFormat, dataFormat, cultureCode)"
+  },
+  {
+    "name": "IndexOf",
+    "category": "String",
+    "kind": "function",
+    "path": "docs/functions/string/IndexOf.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-index-of.html",
+    "official_sha256": "c9a2648092997a43db9fe37b854f50ca71c3588ea25dc58640c3c05203e2e125",
+    "parameters": [
+      {
+        "name": "sourceString",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Original text to inspect or transform; unchanged source remains available to the caller."
+      },
+      {
+        "name": "substring",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Text to find; IndexOf returns its 1-based starting position."
+      }
+    ],
+    "syntax": "IndexOf(sourceString, substring)"
+  },
+  {
+    "name": "Length",
+    "category": "String",
+    "kind": "function",
+    "path": "docs/functions/string/Length.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-length.html",
+    "official_sha256": "656af84a0227b57c321f1217ffa69db9575f4c154b4280c355b0e65306853d1f",
+    "parameters": [
+      {
+        "name": "sourceString",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Original text to inspect or transform; unchanged source remains available to the caller."
+      }
+    ],
+    "syntax": "Length(sourceString)"
+  },
+  {
+    "name": "Lowercase",
+    "category": "String",
+    "kind": "function",
+    "path": "docs/functions/string/Lowercase.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-lowercase.html",
+    "official_sha256": "6c75603e305bd4780b9d6c8c83753797340f7d0557486d8ce6984b2c1fe764eb",
+    "parameters": [
+      {
+        "name": "sourceString",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Original text to inspect or transform; unchanged source remains available to the caller."
+      }
+    ],
+    "syntax": "Lowercase(sourceString)"
+  },
+  {
+    "name": "ProperCase",
+    "category": "String",
+    "kind": "function",
+    "path": "docs/functions/string/ProperCase.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-propercase.html",
+    "official_sha256": "b1e0c67712726346ab4784c0b15893d829e9972fb56d9e1263fad85558ab1baa",
+    "parameters": [
+      {
+        "name": "sourceString",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Original text to inspect or transform; unchanged source remains available to the caller."
+      }
+    ],
+    "syntax": "ProperCase(sourceString)"
+  },
+  {
+    "name": "RegExMatch",
+    "category": "String",
+    "kind": "function",
+    "path": "docs/functions/string/RegExMatch.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-regex-match.html",
+    "official_sha256": "f4ddf9fabd4de528ad00ef7f56ffe2b4df5b7cca402fef4c846909d6ab39fb8d",
+    "parameters": [
+      {
+        "name": "sourceString",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Original text to inspect or transform; unchanged source remains available to the caller."
+      },
+      {
+        "name": "regExPattern",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Regular expression compatible with the target product\u2019s regex engine."
+      },
+      {
+        "name": "returnValue",
+        "type": "number or string",
+        "requirement": "Required",
+        "description": "Regex group number or name; 0 requests the entire match."
+      },
+      {
+        "name": "option",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "Optional regex setting such as IgnoreCase, Multiline, Singleline, IgnorePatternWhitespace, or ExplicitCapture; repeat as needed."
+      }
+    ],
+    "syntax": "RegExMatch(sourceString, regExPattern, returnValue, [option1, option2, ...])"
+  },
+  {
+    "name": "Replace",
+    "category": "String",
+    "kind": "function",
+    "path": "docs/functions/string/Replace.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-replace.html",
+    "official_sha256": "d5f8a9edcdeb8f027f62e25446fd4ff3d5d42ab13f6f7508000294167323a22a",
+    "parameters": [
+      {
+        "name": "sourceString",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Original text to inspect or transform; unchanged source remains available to the caller."
+      },
+      {
+        "name": "searchSubstring",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Literal substring to replace; ReplaceList accepts further search strings."
+      },
+      {
+        "name": "replacementSubstring",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Replacement text; ReplaceList uses it for every listed search string."
+      }
+    ],
+    "syntax": "Replace(sourceString, searchSubstring, replacementSubstring)"
+  },
+  {
+    "name": "ReplaceList",
+    "category": "String",
+    "kind": "function",
+    "path": "docs/functions/string/ReplaceList.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-replace-list.html",
+    "official_sha256": "a48c1a0c66bb3320e52e863f857cea7b8f4cf5652325df9d48b691554efec445",
+    "parameters": [
+      {
+        "name": "sourceString",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Original text to inspect or transform; unchanged source remains available to the caller."
+      },
+      {
+        "name": "replacementString",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Replacement text; ReplaceList uses it for every listed search string."
+      },
+      {
+        "name": "searchString1",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Literal substring to replace; ReplaceList accepts further search strings."
+      }
+    ],
+    "syntax": "ReplaceList(sourceString, replacementString, searchString1, [searchString2], ...)"
+  },
+  {
+    "name": "StringToDate",
+    "category": "String",
+    "kind": "function",
+    "path": "docs/functions/string/StringToDate.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-date-time/mc-ampscript-reference-date-time-string-to-date.html",
+    "official_sha256": "ffcca7b286663d8fbb7f728cee055e556c6a8ef8a8310205a0466358c5eced58",
+    "parameters": [
+      {
+        "name": "dateString",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Parseable date/timestamp string; ISO notation avoids regional ambiguity."
+      }
+    ],
+    "syntax": "StringToDate(dateString)"
+  },
+  {
+    "name": "StringToHex",
+    "category": "String",
+    "kind": "function",
+    "path": "docs/functions/string/StringToHex.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-to-hex.html",
+    "official_sha256": "9daecccc0c16beb96dca12d538668cc03f485f79dd98af8ff009220c7fe9aa45",
+    "parameters": [
+      {
+        "name": "sourceString",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Original text to inspect or transform; unchanged source remains available to the caller."
+      },
+      {
+        "name": "charSet",
+        "type": "string",
+        "requirement": "Optional",
+        "description": "UTF-8 (default) or UTF-16; different encodings produce different byte sequences."
+      }
+    ],
+    "syntax": "StringToHex(sourceString, charSet)"
+  },
+  {
+    "name": "Substring",
+    "category": "String",
+    "kind": "function",
+    "path": "docs/functions/string/Substring.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-substring.html",
+    "official_sha256": "93d2b1c31b361b570b6cc0807f5c74546b9d72fec9dbd7b05cf1a4db88c1b413",
+    "parameters": [
+      {
+        "name": "sourceString",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Original text to inspect or transform; unchanged source remains available to the caller."
+      },
+      {
+        "name": "startPosition",
+        "type": "number",
+        "requirement": "Required",
+        "description": "1-based character offset at which extraction begins."
+      },
+      {
+        "name": "substringLength",
+        "type": "number",
+        "requirement": "Optional",
+        "description": "Maximum characters to take; omit to read through the end."
+      }
+    ],
+    "syntax": "Substring(sourceString, startPosition, substringLength)"
+  },
+  {
+    "name": "Trim",
+    "category": "String",
+    "kind": "function",
+    "path": "docs/functions/string/Trim.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-trim.html",
+    "official_sha256": "476e98bd08c3a889c307b1330efb011987b68de6b0c3b03a56877dee04a3a37b",
+    "parameters": [
+      {
+        "name": "sourceString",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Original text to inspect or transform; unchanged source remains available to the caller."
+      }
+    ],
+    "syntax": "Trim(sourceString)"
+  },
+  {
+    "name": "Uppercase",
+    "category": "String",
+    "kind": "function",
+    "path": "docs/functions/string/Uppercase.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-string/mc-ampscript-reference-string-uppercase.html",
+    "official_sha256": "81842b0ec43a9e276e35aa2eb9554fedc1d9e4cb30c46a931f4aa5c525d6645a",
+    "parameters": [
+      {
+        "name": "sourceString",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Original text to inspect or transform; unchanged source remains available to the caller."
+      }
+    ],
+    "syntax": "Uppercase(sourceString)"
+  },
+  {
+    "name": "AttributeValue",
+    "category": "Utilities",
+    "kind": "function",
+    "path": "docs/functions/utilities/AttributeValue.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-attribute-value.html",
+    "official_sha256": "cad9c8ce48b788d4e6bcdab33c26fe3a90774e93f789b16ccaf28cefcee7e697",
+    "parameters": [
+      {
+        "name": "attribute",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Attribute name to read; for UpsertContact this must be phone."
+      }
+    ],
+    "syntax": "AttributeValue(attribute)"
+  },
+  {
+    "name": "Domain",
+    "category": "Utilities",
+    "kind": "function",
+    "path": "docs/functions/utilities/Domain.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-domain.html",
+    "official_sha256": "b60e2c37926279a89be67c6e0cc38d738811d25d1aaeed3f799eafdbd2825d37",
+    "parameters": [
+      {
+        "name": "emailAddress",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Email-address text to inspect; structural checks do not establish deliverability."
+      }
+    ],
+    "syntax": "Domain(emailAddress)"
+  },
+  {
+    "name": "Empty",
+    "category": "Utilities",
+    "kind": "function",
+    "path": "docs/functions/utilities/Empty.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-empty.html",
+    "official_sha256": "877252f0b374770c36a0ae08c8777620dddf8b4163c9745e13438deb075508a3",
+    "parameters": [
+      {
+        "name": "variable",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value to test for null/empty; use a variable for portability to Next."
+      }
+    ],
+    "syntax": "Empty(variable)"
+  },
+  {
+    "name": "If",
+    "category": "Utilities",
+    "kind": "statement",
+    "path": "docs/functions/utilities/If.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/guide/mc-ampscript-guide-language-basics-if-statements.html",
+    "official_sha256": "7273336b3604057d540f2164a203e60249dffbaba7519d057f3e4e0c2a96d038",
+    "parameters": [
+      {
+        "name": "condition",
+        "type": "boolean expression",
+        "requirement": "Required",
+        "description": "Expression controlling a statement block; this is not a positional function parameter."
+      }
+    ],
+    "syntax": "IF condition THEN\n  /* statements */\nELSEIF otherCondition THEN\n  /* statements */\nELSE\n  /* statements */\nENDIF"
+  },
+  {
+    "name": "IIf",
+    "category": "Utilities",
+    "kind": "function",
+    "path": "docs/functions/utilities/IIf.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-iif.html",
+    "official_sha256": "cba095760c1e898641cc12f98677bd76c3f5ed675dace88bc466cbbee00d3b7c",
+    "parameters": [
+      {
+        "name": "condition",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Boolean expression evaluated for branch selection."
+      },
+      {
+        "name": "valueIfTrue",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value selected for a true/false condition, respectively."
+      },
+      {
+        "name": "valueIfFalse",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value selected for a true/false condition, respectively."
+      }
+    ],
+    "syntax": "Iif(condition, valueIfTrue, valueIfFalse)"
+  },
+  {
+    "name": "IsEmailAddress",
+    "category": "Utilities",
+    "kind": "function",
+    "path": "docs/functions/utilities/IsEmailAddress.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-is-email-address.html",
+    "official_sha256": "ef3ebfacdaae5bedba61dc960c4e0ffba2b06cd00f31e76c9549b9764085d7fe",
+    "parameters": [
+      {
+        "name": "emailAddress",
+        "type": "String",
+        "requirement": "Required",
+        "description": "Email-address text to inspect; structural checks do not establish deliverability."
+      }
+    ],
+    "syntax": "IsEmailAddress(emailAddress)"
+  },
+  {
+    "name": "IsNull",
+    "category": "Utilities",
+    "kind": "function",
+    "path": "docs/functions/utilities/IsNull.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-is-null.html",
+    "official_sha256": "e843f6c7effc028a4ea8bb63b8443869318a07a2814c01913eafd9c57447f96a",
+    "parameters": [
+      {
+        "name": "valueToTest",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Value to test specifically for null, rather than empty text."
+      }
+    ],
+    "syntax": "IsNull(valueToTest)"
+  },
+  {
+    "name": "IsPhoneNumber",
+    "category": "Utilities",
+    "kind": "function",
+    "path": "docs/functions/utilities/IsPhoneNumber.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-is-phone-number.html",
+    "official_sha256": "473617e2a0757b326d77adff946625e8aa8d6aa13f4f38e0d9de81eae41c368b",
+    "parameters": [
+      {
+        "name": "phoneNumber",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Phone string; include country code for UpsertContact. IsPhoneNumber checks NANP formatting."
+      }
+    ],
+    "syntax": "IsPhoneNumber(phoneNumber)"
+  },
+  {
+    "name": "Output",
+    "category": "Utilities",
+    "kind": "function",
+    "path": "docs/functions/utilities/Output.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-output.html",
+    "official_sha256": "d6b799f3b54a42300c9efa737222356c9c62d10a6b72b375a0eb8876466d7532",
+    "parameters": [
+      {
+        "name": "value",
+        "type": "AMPscript function",
+        "requirement": "Required",
+        "description": "Nested function call whose result is written to rendered content."
+      }
+    ],
+    "syntax": "Output(value)"
+  },
+  {
+    "name": "OutputLine",
+    "category": "Utilities",
+    "kind": "function",
+    "path": "docs/functions/utilities/OutputLine.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-output-line.html",
+    "official_sha256": "528dbc15ca8b2f5ae7977f82dff2527e6ca7dff99c26c97df4ba735f77381718",
+    "parameters": [
+      {
+        "name": "value",
+        "type": "AMPscript function",
+        "requirement": "Required",
+        "description": "Nested function call whose result is written to rendered content."
+      }
+    ],
+    "syntax": "OutputLine(value)"
+  },
+  {
+    "name": "V",
+    "category": "Utilities",
+    "kind": "function",
+    "path": "docs/functions/utilities/V.md",
+    "official_url": "https://developer.salesforce.com/docs/marketing/marketing-cloud-ampscript/references/mc-ampscript-utilities/mc-ampscript-reference-utilities-v.html",
+    "official_sha256": "150bc2d075ce002b0ff0906d7ef4685783154746d806ae4544b35fb2ae76702a",
+    "parameters": [
+      {
+        "name": "variableName",
+        "type": "string",
+        "requirement": "Required",
+        "description": "Variable whose current value is rendered."
+      }
+    ],
+    "syntax": "v(variableName)"
+  }
+]
