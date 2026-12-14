@@ -1,0 +1,2 @@
+# Preserve the historical README exactly, including its original whitespace.
+docs/legacy/original-readme.md -whitespace

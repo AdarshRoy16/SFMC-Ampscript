@@ -1,0 +1,732 @@
+{
+  "source_url": "https://ampscript.com/ampscript-functions/",
+  "retrieved_on": "2026-12-14",
+  "source_sha256": "044887b94363b4ec16838f1c4604a602c99d6b4dcca5bc0ddd7b70dd14012f7e",
+  "entries": [
+    {
+      "name": "AddObjectArrayItem",
+      "category": "API",
+      "kind": "function"
+    },
+    {
+      "name": "CreateObject",
+      "category": "API",
+      "kind": "function"
+    },
+    {
+      "name": "InvokeCreate",
+      "category": "API",
+      "kind": "function"
+    },
+    {
+      "name": "InvokeDelete",
+      "category": "API",
+      "kind": "function"
+    },
+    {
+      "name": "InvokeExecute",
+      "category": "API",
+      "kind": "function"
+    },
+    {
+      "name": "InvokePerform",
+      "category": "API",
+      "kind": "function"
+    },
+    {
+      "name": "InvokeRetrieve",
+      "category": "API",
+      "kind": "function"
+    },
+    {
+      "name": "InvokeUpdate",
+      "category": "API",
+      "kind": "function"
+    },
+    {
+      "name": "RaiseError",
+      "category": "API",
+      "kind": "function"
+    },
+    {
+      "name": "SetObjectProperty",
+      "category": "API",
+      "kind": "function"
+    },
+    {
+      "name": "UpsertContact",
+      "category": "Contacts",
+      "kind": "function"
+    },
+    {
+      "name": "AttachFile",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "BarCodeURL",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "BeginImpressionRegion",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "BuildOptionList",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "BuildRowSetFromString",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "BuildRowSetFromXML",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "ContentArea",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "ContentAreaByName",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "ContentBlockbyId",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "ContentBlockbyKey",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "ContentBlockbyName",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "ContentImagebyID",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "ContentImagebyKey",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "CreateSmsConversation",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "EndImpressionRegion",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "EndSmsConversation",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "GetPortfolioItem",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "Image",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "_messageContext",
+      "category": "Content",
+      "kind": "variable"
+    },
+    {
+      "name": "SetSmsConversationNextKeyword",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "TransformXML",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "TreatAsContent",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "TreatAsContentArea",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "WAT",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "WATP",
+      "category": "Content",
+      "kind": "function"
+    },
+    {
+      "name": "ClaimRow",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "ClaimRowValue",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "DataExtensionRowCount",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "DeleteData",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "DeleteDE",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "ExecuteFilter",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "ExecuteFilterOrderedRows",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "Field",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "InsertData",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "InsertDE",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "Lookup",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "LookupOrderedRows",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "LookupOrderedRowsCS",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "LookupRows",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "LookupRowsCS",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "Row",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "RowCount",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "UpdateData",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "UpdateDE",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "UpsertData",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "UpsertDE",
+      "category": "Data Extension",
+      "kind": "function"
+    },
+    {
+      "name": "DateAdd",
+      "category": "Date Time",
+      "kind": "function"
+    },
+    {
+      "name": "DateDiff",
+      "category": "Date Time",
+      "kind": "function"
+    },
+    {
+      "name": "DateParse",
+      "category": "Date Time",
+      "kind": "function"
+    },
+    {
+      "name": "DatePart",
+      "category": "Date Time",
+      "kind": "function"
+    },
+    {
+      "name": "GetSendTime",
+      "category": "Date Time",
+      "kind": "function"
+    },
+    {
+      "name": "LocalDateToSystemDate",
+      "category": "Date Time",
+      "kind": "function"
+    },
+    {
+      "name": "Now",
+      "category": "Date Time",
+      "kind": "function"
+    },
+    {
+      "name": "SystemDateToLocalDate",
+      "category": "Date Time",
+      "kind": "function"
+    },
+    {
+      "name": "Base64Decode",
+      "category": "Encryption",
+      "kind": "function"
+    },
+    {
+      "name": "Base64Encode",
+      "category": "Encryption",
+      "kind": "function"
+    },
+    {
+      "name": "DecryptSymmetric",
+      "category": "Encryption",
+      "kind": "function"
+    },
+    {
+      "name": "EncryptSymmetric",
+      "category": "Encryption",
+      "kind": "function"
+    },
+    {
+      "name": "GUID",
+      "category": "Encryption",
+      "kind": "function"
+    },
+    {
+      "name": "MD5",
+      "category": "Encryption",
+      "kind": "function"
+    },
+    {
+      "name": "SHA1",
+      "category": "Encryption",
+      "kind": "function"
+    },
+    {
+      "name": "SHA256",
+      "category": "Encryption",
+      "kind": "function"
+    },
+    {
+      "name": "HTTPGet",
+      "category": "HTTP",
+      "kind": "function"
+    },
+    {
+      "name": "HTTPPost",
+      "category": "HTTP",
+      "kind": "function"
+    },
+    {
+      "name": "HTTPPost2",
+      "category": "HTTP",
+      "kind": "function"
+    },
+    {
+      "name": "HTTPRequestHeader",
+      "category": "HTTP",
+      "kind": "function"
+    },
+    {
+      "name": "IsCHTMLBrowser",
+      "category": "HTTP",
+      "kind": "function"
+    },
+    {
+      "name": "RedirectTo",
+      "category": "HTTP",
+      "kind": "function"
+    },
+    {
+      "name": "URLEncode",
+      "category": "HTTP",
+      "kind": "function"
+    },
+    {
+      "name": "WrapLongURL",
+      "category": "HTTP",
+      "kind": "function"
+    },
+    {
+      "name": "Add",
+      "category": "Math",
+      "kind": "function"
+    },
+    {
+      "name": "Divide",
+      "category": "Math",
+      "kind": "function"
+    },
+    {
+      "name": "FormatCurrency",
+      "category": "Math",
+      "kind": "function"
+    },
+    {
+      "name": "FormatNumber",
+      "category": "Math",
+      "kind": "function"
+    },
+    {
+      "name": "Mod",
+      "category": "Math",
+      "kind": "function"
+    },
+    {
+      "name": "Multiply",
+      "category": "Math",
+      "kind": "function"
+    },
+    {
+      "name": "Random",
+      "category": "Math",
+      "kind": "function"
+    },
+    {
+      "name": "Subtract",
+      "category": "Math",
+      "kind": "function"
+    },
+    {
+      "name": "AddMscrmListMember",
+      "category": "Microsoft Dynamics CRM",
+      "kind": "function"
+    },
+    {
+      "name": "CreateMscrmRecord",
+      "category": "Microsoft Dynamics CRM",
+      "kind": "function"
+    },
+    {
+      "name": "DescribeMscrmEntities",
+      "category": "Microsoft Dynamics CRM",
+      "kind": "function"
+    },
+    {
+      "name": "DescribeMscrmEntityAttributes",
+      "category": "Microsoft Dynamics CRM",
+      "kind": "function"
+    },
+    {
+      "name": "RetrieveMscrmRecords",
+      "category": "Microsoft Dynamics CRM",
+      "kind": "function"
+    },
+    {
+      "name": "RetrieveMscrmRecordsFetchXML",
+      "category": "Microsoft Dynamics CRM",
+      "kind": "function"
+    },
+    {
+      "name": "SetStateMscrmRecord",
+      "category": "Microsoft Dynamics CRM",
+      "kind": "function"
+    },
+    {
+      "name": "UpdateMscrmRecords",
+      "category": "Microsoft Dynamics CRM",
+      "kind": "function"
+    },
+    {
+      "name": "UpsertMscrmRecord",
+      "category": "Microsoft Dynamics CRM",
+      "kind": "function"
+    },
+    {
+      "name": "CreateSalesforceObject",
+      "category": "Salesforce",
+      "kind": "function"
+    },
+    {
+      "name": "LongSFID",
+      "category": "Salesforce",
+      "kind": "function"
+    },
+    {
+      "name": "RetrieveSalesforceJobSources",
+      "category": "Salesforce",
+      "kind": "function"
+    },
+    {
+      "name": "RetrieveSalesforceObjects",
+      "category": "Salesforce",
+      "kind": "function"
+    },
+    {
+      "name": "UpdateSingleSalesforceObject",
+      "category": "Salesforce",
+      "kind": "function"
+    },
+    {
+      "name": "AuthenticatedEmployeeID",
+      "category": "Sites",
+      "kind": "function"
+    },
+    {
+      "name": "AuthenticatedEmployeeNotificationAddress",
+      "category": "Sites",
+      "kind": "function"
+    },
+    {
+      "name": "AuthenticatedEmployeeUserName",
+      "category": "Sites",
+      "kind": "function"
+    },
+    {
+      "name": "AuthenticatedEnterpriseID",
+      "category": "Sites",
+      "kind": "function"
+    },
+    {
+      "name": "AuthenticatedMemberID",
+      "category": "Sites",
+      "kind": "function"
+    },
+    {
+      "name": "AuthenticatedMemberName",
+      "category": "Sites",
+      "kind": "function"
+    },
+    {
+      "name": "CloudPagesURL",
+      "category": "Sites",
+      "kind": "function"
+    },
+    {
+      "name": "IsNullDefault",
+      "category": "Sites",
+      "kind": "function"
+    },
+    {
+      "name": "LiveContentMicrositeURL",
+      "category": "Sites",
+      "kind": "function"
+    },
+    {
+      "name": "MicrositeURL",
+      "category": "Sites",
+      "kind": "function"
+    },
+    {
+      "name": "QueryParameter",
+      "category": "Sites",
+      "kind": "function"
+    },
+    {
+      "name": "Redirect",
+      "category": "Sites",
+      "kind": "function"
+    },
+    {
+      "name": "RequestParameter",
+      "category": "Sites",
+      "kind": "function"
+    },
+    {
+      "name": "GetPublishedSocialContent",
+      "category": "Social",
+      "kind": "function"
+    },
+    {
+      "name": "GetSocialPublishURL",
+      "category": "Social",
+      "kind": "function"
+    },
+    {
+      "name": "GetSocialPublishURLByName",
+      "category": "Social",
+      "kind": "function"
+    },
+    {
+      "name": "Char",
+      "category": "String",
+      "kind": "function"
+    },
+    {
+      "name": "Concat",
+      "category": "String",
+      "kind": "function"
+    },
+    {
+      "name": "Format",
+      "category": "String",
+      "kind": "function"
+    },
+    {
+      "name": "IndexOf",
+      "category": "String",
+      "kind": "function"
+    },
+    {
+      "name": "Length",
+      "category": "String",
+      "kind": "function"
+    },
+    {
+      "name": "Lowercase",
+      "category": "String",
+      "kind": "function"
+    },
+    {
+      "name": "ProperCase",
+      "category": "String",
+      "kind": "function"
+    },
+    {
+      "name": "RegExMatch",
+      "category": "String",
+      "kind": "function"
+    },
+    {
+      "name": "Replace",
+      "category": "String",
+      "kind": "function"
+    },
+    {
+      "name": "ReplaceList",
+      "category": "String",
+      "kind": "function"
+    },
+    {
+      "name": "StringToDate",
+      "category": "String",
+      "kind": "function"
+    },
+    {
+      "name": "StringToHex",
+      "category": "String",
+      "kind": "function"
+    },
+    {
+      "name": "Substring",
+      "category": "String",
+      "kind": "function"
+    },
+    {
+      "name": "Trim",
+      "category": "String",
+      "kind": "function"
+    },
+    {
+      "name": "Uppercase",
+      "category": "String",
+      "kind": "function"
+    },
+    {
+      "name": "AttributeValue",
+      "category": "Utilities",
+      "kind": "function"
+    },
+    {
+      "name": "Domain",
+      "category": "Utilities",
+      "kind": "function"
+    },
+    {
+      "name": "Empty",
+      "category": "Utilities",
+      "kind": "function"
+    },
+    {
+      "name": "If",
+      "category": "Utilities",
+      "kind": "statement"
+    },
+    {
+      "name": "IIf",
+      "category": "Utilities",
+      "kind": "function"
+    },
+    {
+      "name": "IsEmailAddress",
+      "category": "Utilities",
+      "kind": "function"
+    },
+    {
+      "name": "IsNull",
+      "category": "Utilities",
+      "kind": "function"
+    },
+    {
+      "name": "IsPhoneNumber",
+      "category": "Utilities",
+      "kind": "function"
+    },
+    {
+      "name": "Output",
+      "category": "Utilities",
+      "kind": "function"
+    },
+    {
+      "name": "OutputLine",
+      "category": "Utilities",
+      "kind": "function"
+    },
+    {
+      "name": "V",
+      "category": "Utilities",
+      "kind": "function"
+    }
+  ]
+}
